@@ -1,0 +1,1001 @@
+institution_name,state,admission_rate,sat_average,undergrad_population,in_state_tuition
+Lynn University,FL,0.7347,1134.0,2859.0,46450.0
+Williamson Christian College,TN,,,41.0,"$17,010"
+Northeast Lakeview College,TX,,,6471.0,3412.0
+Santa Rosa Junior College,CA,,,15080.0,1318.0
+Miami University-Hamilton,OH,,,2043.0,7709.0
+Collin County Community College District,TX,,,26449.0,2014.0
+Northwest Shoals Community College,AL,,,1969.0,5551.0
+Carolinas College of Health Sciences,NC,0.599,1130.0,533.0,19341.0
+University of Wisconsin-Eau Claire,WI,0.8234,1220.0,8895.0,10207.0
+Remington College-Baton Rouge Campus,LA,,,210.0,17568.0
+Parkland College,IL,,,3348.0,4464.0
+University of Vermont,VT,0.653,1374.0,11743.0,19514.0
+Universal College of Healing Arts,NE,,,26.0,11822.0
+Virginia Commonwealth University,VA,0.9262,1137.0,20753.0,17490.0
+University of Cincinnati-Blue Ash College,OH,,,4354.0,7416.0
+Northern Essex Community College,MA,,,3685.0,7452.0
+Immaculata University,PA,0.8576,1260.0,1320.0,30170.0
+Aquinas College,MI,0.8988,1025.0,1083.0,"$41,992"
+Loyola University New Orleans,LA,0.9305,,2812.0,"$51,664"
+Yeshiva Gedola Tiferes Yerachmiel,NJ,0.5147,,177.0,9750.0
+Winona State University,MN,0.7549,,5144.0,11232.0
+Chamberlain University-Ohio,OH,0.875,,257.0,20845.0
+University of Southern California,CA,0.0981,1495.0,20443.0,75162.0
+Pasco-Hernando State College,FL,,,6900.0,3155.0
+Galen Health Institutes-Wichita,KS,,,233.0,17984.0
+Herzing University-Birmingham,AL,0.9326000000000001,,442.0,13820.0
+University of New Mexico-Valencia County Campus,NM,,,525.0,"$1,878"
+California State University-Fullerton,CA,0.9052,,38546.0,"$7,952"
+Highland Community College,KS,,,1279.0,4650.0
+Wittenberg University,OH,0.7235,1179.0,1215.0,47064.0
+Crowley's Ridge College,AR,,,165.0,17450.0
+North Carolina Wesleyan University,NC,0.8023,,1214.0,37856.0
+William Jessup University,CA,0.9333,1150.0,1294.0,37150.0
+Dewey University-Manati,PR,,,221.0,7630.0
+University of Maryland Global Campus,MD,,,49664.0,8280.0
+Trinity Health System School of Nursing,OH,1.0,,26.0,9539.0
+Kilgore College,TX,,,3215.0,2160.0
+Georgia Military College - Columbus,GA,,,,8112.0
+Georgia Military College - Fairburn,GA,,,,8112.0
+Simmons University,MA,0.6998000000000001,1316.0,1670.0,48240.0
+Maine Maritime Academy,ME,0.5414,1166.0,942.0,15622.0
+Thomas College,ME,0.963,,647.0,32654.0
+Tidewater Tech-Trades,VA,,,367.0,16337.0
+NUC University - Ponce,PR,,,,9400.0
+Fortis College-Salt Lake City,UT,,,383.0,13836.0
+ECPI University - San Antonio,TX,,,,18484.0
+Grace College and Theological Seminary,IN,0.8215,1119.0,1464.0,32412.0
+Southern Arkansas University Tech,AR,,,672.0,5190.0
+University of Guam,GU,,,2515.0,6110.0
+Wharton County Junior College,TX,,,4585.0,3204.0
+Chabot College,CA,,,11392.0,1334.0
+Lower Columbia College,WA,,,1932.0,4795.0
+Yeshivath Viznitz,NY,,,1159.0,14000.0
+Lamar Community College,CO,,,400.0,"$4,700"
+Russell Sage College,NY,0.5326000000000001,,1244.0,39812.0
+Compton College,CA,,,3142.0,1142.0
+East Stroudsburg University of Pennsylvania,PA,0.9205000000000001,1084.0,4814.0,11692.0
+Purdue University Fort Wayne,IN,0.8389000000000001,1100.0,5484.0,9532.0
+Carnegie Institute,MI,,,93.0,"$16,410"
+Grambling State University,LA,0.4486,943.0,4164.0,7783.0
+Benedictine College,KS,0.9812000000000001,1252.0,2272.0,37750.0
+Boston Baptist College,MA,0.9091,,19.0,14304.0
+Arizona College of Nursing-Cincinnati,OH,1.0,,77.0,"$23,880"
+University of Wisconsin-Stevens Point,WI,0.918,1150.0,7306.0,9669.0
+University of West Alabama,AL,0.42650000000000005,1015.0,2974.0,10960.0
+Eastern Maine Community College,ME,,,1840.0,4156.0
+Cox College,MO,1.0,,540.0,"$14,822"
+Emmaus Bible College,IA,0.5979,1161.0,224.0,"$21,350"
+Providence Christian College,CA,1.0,,168.0,41942.0
+Galen Health Institutes-Pikeville,KY,,,169.0,17984.0
+Ponce Health Sciences University-East,PR,0.7982,,131.0,11489.0
+University of Oregon,OR,0.883,1272.0,20497.0,16755.0
+University of Arkansas Community College-Morrilton,AR,1.0,1020.0,1447.0,3878.0
+North Carolina A & T State University,NC,0.499,1074.0,12182.0,6813.0
+Ursuline College,OH,0.7493000000000001,1097.0,670.0,39780.0
+Massachusetts Maritime Academy,MA,0.9470000000000001,,1395.0,"$13,340"
+College of the Marshall Islands,MH,,,1009.0,6840.0
+Herzing University-Atlanta,GA,0.9375,,387.0,13820.0
+Strayer University-Lithonia Campus,GA,,,,13920.0
+Columbia Southern University,AL,,,12176.0,"$6,472"
+Platt College-Ontario,CA,,,500.0,"$15,451"
+Wilberforce University,OH,0.405,,822.0,16632.0
+Nova Southeastern University,FL,0.7321000000000001,1157.0,7240.0,40360.0
+Lake-Sumter State College,FL,,,4177.0,"$3,292"
+Galen Health Institutes-Salt Lake City,UT,,,122.0,17984.0
+Galen Health Institutes-Miami Campus,FL,,,813.0,18790.0
+University of New Hampshire College of Professional Studies Online,NH,,,1157.0,"$8,112"
+Ivy Tech Community College-Fort Wayne,IN,,,,5154.0
+CUNY John Jay College of Criminal Justice,NY,0.5711,1080.0,11590.0,7470.0
+Huertas College,PR,,,430.0,8750.0
+Contra Costa College,CA,,,5203.0,1128.0
+New Mexico State University-Grants,NM,,,356.0,"$2,136"
+Franciscan University of Steubenville,OH,0.5836,1220.0,2901.0,35900.0
+Portland State University,OR,0.9087000000000001,,13182.0,12315.0
+Gateway Community and Technical College,KY,,,3167.0,"$4,872"
+Coastline Community College,CA,,,7393.0,1186.0
+University of North Alabama,AL,0.8731,,5811.0,"$12,480"
+Cuyahoga Community College District,OH,,,13382.0,"$3,249"
+Pennsylvania Highlands Community College,PA,,,788.0,7320.0
+Bethel University,IN,0.9766,1014.0,1008.0,35380.0
+Arizona College of Nursing-Tempe,AZ,1.0,,1202.0,26733.0
+Hampshire College,MA,0.7528,,839.0,61124.0
+Bryan University,MO,,,144.0,15868.0
+Florida Southern College,FL,0.6442,1252.0,2656.0,46168.0
+Rochester Christian University,MI,0.9765,,792.0,30510.0
+Wingate University,NC,0.9113,1111.0,2668.0,"$41,686"
+Schenectady County Community College,NY,,,1507.0,"$6,612"
+Martin Luther College,MN,0.8717,1090.0,725.0,18660.0
+The University of Texas at Austin,TX,0.2664,1395.0,42855.0,11656.0
+El Camino Community College District,CA,,,19210.0,1156.0
+San Joaquin Delta College,CA,,,,1180.0
+Butler County Community College,PA,,,1789.0,6210.0
+Bucks County Community College-Gene and Marlene Epstein Campus at Lower Bucks,PA,,,,5683.0
+Christ Mission College,TX,1.0,,32.0,"$8,806"
+Georgia Piedmont Technical College,GA,,,2198.0,3386.0
+University of South Carolina-Union,SC,0.6222,,270.0,"$7,558"
+Savannah Technical College,GA,,,3366.0,"$3,330"
+South Dakota State University,SD,0.9834,1120.0,9198.0,"$9,554"
+Gulf Coast State College,FL,,,3934.0,2370.0
+Rasmussen University-Bloomington,MN,,,,11843.0
+Northland Pioneer College,AZ,,,1010.0,"$2,280"
+Somerset Community College,KY,,,4166.0,4872.0
+George Mason University,VA,0.8748,1274.0,27752.0,14316.0
+Marian University,WI,0.7498,,1010.0,37422.0
+Millsaps College,MS,0.4312,1181.0,549.0,45570.0
+Beth Hamedrash Shaarei Yosher Institute,NY,0.8974000000000001,,91.0,"$14,000"
+Fort Scott Community College,KS,,,693.0,3570.0
+City Colleges of Chicago-Harry S Truman College,IL,,,2505.0,4710.0
+Trevecca Nazarene University,TN,0.6944,1091.0,1737.0,"$33,300"
+Minnesota North College - Mesabi Range Virginia,MN,,,,6291.0
+Bluefield State University,WV,0.9723,989.0,1042.0,"$10,648"
+Pepperdine University,CA,0.6286,1384.0,3553.0,72672.0
+University of Northern Colorado,CO,0.8585,1082.0,5598.0,12882.0
+Columbia College,SC,0.9393,,1343.0,24436.0
+EDP University of Puerto Rico-Villalba,PR,0.7565000000000001,,379.0,"$7,050"
+Terra State Community College,OH,,,1028.0,6306.0
+The University of Texas at Arlington,TX,0.799,1124.0,32294.0,11950.0
+Wartburg College,IA,0.7584000000000001,1136.0,1452.0,"$27,300"
+The Landing School,ME,,,32.0,28870.0
+Saint Joseph's University - Lancaster,PA,0.4121,,1280.0,22758.0
+Yeshiva University,NY,0.5562,1426.0,2852.0,53150.0
+Kauai Community College,HI,,,716.0,3252.0
+American International College,MA,0.9957,,1017.0,45530.0
+Paul Smiths College of Arts and Science,NY,0.7653000000000001,,579.0,34000.0
+Grace Christian University,MI,0.9916,,716.0,17565.0
+Webber International University,FL,0.6940000000000001,,813.0,34780.0
+National Conservatory of Dramatic Arts,DC,1.0,,16.0,12000.0
+Gupton Jones College of Funeral Service,GA,,,338.0,20950.0
+Kansas City Kansas Community College,KS,,,3319.0,3210.0
+Pacific Oaks College,CA,0.3438,,312.0,15180.0
+Riverside City College,CA,,,18346.0,1428.0
+Spartanburg Methodist College,SC,0.7816000000000001,,1116.0,21700.0
+Century College,PR,,,678.0,9100.0
+Eastern Oklahoma State College,OK,,,964.0,4947.0
+West Coast University-Texas,TX,,,2673.0,17482.0
+College of DuPage,IL,,,16114.0,4680.0
+Columbus Technical Campus,KS,,,,3780.0
+Los Angeles Pierce College,CA,,,13436.0,"$1,238"
+Butte College,CA,,,8890.0,1374.0
+Waukesha County Technical College,WI,,,4955.0,4952.0
+Appalachian Bible College,WV,0.7778,1039.0,193.0,19700.0
+Unity Environmental University - Unity,ME,,,,17476.0
+Ohio University-Southern Campus,OH,,,415.0,6552.0
+Asbury University,KY,0.634,,1420.0,35452.0
+Skidmore College,NY,0.21050000000000002,1405.0,2694.0,70580.0
+North Central College,IL,0.7733,1213.0,2428.0,47340.0
+Missouri Baptist University,MO,0.686,910.0,1488.0,36084.0
+Harrisburg University of Science and Technology,PA,0.8735,,615.0,25100.0
+Mohawk Valley Community College,NY,,,2950.0,"$6,324"
+Minnesota North College - Mesabi Range Eveleth,MN,,,,6291.0
+Alaska Bible College,AK,,,24.0,9700.0
+Kent State University at Salem,OH,,,1164.0,7716.0
+Flagler College,FL,0.8076,1084.0,2391.0,33490.0
+Sarah Lawrence College,NY,0.6173000000000001,1366.0,1530.0,70198.0
+Bismarck State College,ND,,,2839.0,"$6,037"
+Cecil College,MD,,,1363.0,5640.0
+Mesalands Community College,NM,,,411.0,"$2,136"
+Butler Community College,KS,,,5104.0,3704.0
+St. Mary's College of Maryland,MD,0.6863,1261.0,1603.0,15686.0
+United States Coast Guard Academy,CT,0.22440000000000002,1339.0,1108.0,0.0
+Northern Marianas College,MP,,,1225.0,4038.0
+Saint Joseph's College of Maine,ME,0.8351000000000001,1040.0,964.0,"$45,744"
+Atlantic Acting School,NY,0.0183,,82.0,22700.0
+Imperial Valley College,CA,,,7652.0,1148.0
+Simon's Rock at Bard College,NY,0.9589000000000001,,225.0,69320.0
+California Lutheran University,CA,0.7567,1266.0,2296.0,"$54,480"
+Meridian Community College,MS,,,2156.0,"$4,362"
+Keiser University-Pembroke Pines,FL,,,,26016.0
+Marquette University,WI,0.8134,1310.0,7660.0,53270.0
+Pennsylvania State University-Penn State DuBois,PA,0.9712000000000001,1080.0,349.0,"$14,440"
+West Valley College,CA,,,6416.0,$0
+Blackhawk Technical College,WI,,,2488.0,4361.0
+Interactive College of Technology,TX,,,55.0,10970.0
+Thomas Aquinas College - New England,MA,,,,31000.0
+Yeshivath Shaar Hatorah,NY,0.7222000000000001,,76.0,20050.0
+Scripps College,CA,0.3829,1492.0,1113.0,68532.0
+Universidad Politecnica de Puerto Rico,PR,,,3594.0,"$10,722"
+Columbia College - Fort Worth,TX,,,,8256.0
+Mt San Jacinto Community College District,CA,,,15259.0,1451.0
+Keiser University- Miami,FL,,,,"$26,016"
+Warner Pacific University Professional and Graduate Studies,OR,0.5935,,144.0,15480.0
+Weatherford College,TX,,,5094.0,5250.0
+United States Merchant Marine Academy,NY,0.34240000000000004,1207.0,962.0,909.0
+Saint Francis University,PA,0.7682,1155.0,1557.0,45700.0
+Northeastern Technical College,SC,,,921.0,6120.0
+Stockton University,NJ,0.8894000000000001,1139.0,7537.0,16754.0
+University of Illinois Springfield,IL,0.8588,1102.0,2263.0,12640.0
+Haskell Indian Nations University,KS,0.9036000000000001,,978.0,600.0
+Southern California Institute of Architecture,CA,0.766,,236.0,58960.0
+Howard University,DC,0.41340000000000005,1213.0,10108.0,38936.0
+Columbia State Community College,TN,,,3897.0,5104.0
+Berkeley City College,CA,,,4456.0,"$1,258"
+Siena Heights University,MI,0.6890000000000001,954.0,1495.0,"$31,814"
+Arkansas State University-Mountain Home,AR,,,925.0,3360.0
+Michigan Career and Technical Institute,MI,,,118.0,"$8,805"
+Dallas College,TX,,,43869.0,2970.0
+Robeson Community College,NC,,,1551.0,2634.0
+Friends University,KS,0.5522,1080.0,1048.0,35685.0
+Yeshiva Shaar Ephraim,NY,,,113.0,14175.0
+Jarvis Christian University,TX,,,577.0,"$11,720"
+Louisiana Delta Community College,LA,,,3057.0,4159.0
+Southwestern Oklahoma State University,OK,,,3514.0,"$8,683"
+Wheeling University,WV,0.6316,,589.0,"$31,090"
+SUNY Westchester Community College,NY,,,8078.0,6270.0
+Bethel University,TN,0.6023000000000001,972.0,1547.0,"$18,712"
+Walden University,MN,,,9136.0,13140.0
+Davis College,OH,,,273.0,14130.0
+Central Methodist University-College of Graduate and Extended Studies,MO,0.8753000000000001,1120.0,2092.0,"$7,200"
+South Texas Training Center,TX,,,120.0,13566.0
+Liceo de Arte-Dise-O y Comercio,PR,,,212.0,12226.0
+Western Piedmont Community College,NC,,,1339.0,"$2,650"
+Fairmont State University,WV,0.9862000000000001,996.0,2590.0,8708.0
+Rowan College of South Jersey-Cumberland Campus,NJ,,,2074.0,5910.0
+Ecclesia College,AR,0.7381000000000001,,108.0,"$17,300"
+Indiana University of Pennsylvania,PA,0.9077000000000001,1082.0,6764.0,11724.0
+Ashland Community and Technical College,KY,,,1631.0,4872.0
+Arizona State University - ASU California Center - Grand,CA,,,,12010.0
+University of Alaska Fairbanks,AK,,,4207.0,8956.0
+St. Peter's Hospital College of Nursing,NY,1.0,,123.0,15358.0
+Southeastern Oklahoma State University,OK,0.7643000000000001,1087.0,3018.0,7800.0
+Lamar University,TX,0.8641000000000001,1061.0,8150.0,8905.0
+Arizona College of Nursing-Aurora,CO,1.0,,336.0,"$25,667"
+Remington College-Cleveland Campus,OH,,,197.0,16101.0
+Bethune-Cookman University,FL,0.8824000000000001,880.0,2732.0,14794.0
+Saginaw Valley State University,MI,0.7207,1052.0,5989.0,13680.0
+Interactive College of Technology-Newport,KY,,,101.0,"$8,850"
+Rutgers University-New Brunswick,NJ,0.5815,1410.0,37751.0,18824.0
+Inter American University of Puerto Rico-Ponce,PR,0.3373,,2404.0,5780.0
+Bowdoin College,ME,0.0713,1520.0,1873.0,71740.0
+Bunker Hill Community College,MA,,,8612.0,6288.0
+CUNY New York City College of Technology,NY,0.8029000000000001,1010.0,13580.0,7332.0
+California State University-San Bernardino,CA,0.9374,,15023.0,8524.0
+Western Nebraska Community College,NE,,,893.0,3840.0
+Kellogg Community College,MI,,,2971.0,"$3,996"
+Community Christian College,AZ,,,424.0,9675.0
+Arizona State University Digital Immersion,AZ,0.6669,,53782.0,11974.0
+South Mountain Community College,AZ,,,3645.0,2358.0
+Southern University and A & M College,LA,0.3512,942.0,5519.0,"$9,958"
+Teachers College of San Joaquin,CA,,,642.0,6926.0
+Missouri Valley College,MO,0.6918000000000001,974.0,1443.0,24200.0
+Covenant College,GA,0.8651000000000001,1294.0,939.0,43668.0
+Bucks County Community College,PA,,,5289.0,5683.0
+Albany College of Pharmacy and Health Sciences,NY,0.5269,1252.0,481.0,"$42,675"
+Walnut Hill College,PA,0.4272,,175.0,"$30,975"
+Trinity Washington University,DC,0.9952000000000001,,1414.0,27135.0
+Arizona College of Nursing-Las Vegas,NV,1.0,,1222.0,24600.0
+Trinity International University-Illinois,IL,1.0,,55.0,12210.0
+Hawaii Pacific University,HI,0.8587,1111.0,2392.0,36734.0
+Pensacola State College,FL,,,7538.0,"$2,363"
+Allan Hancock College,CA,,,8052.0,1158.0
+Purdue University - Purdue Polytechnic Richmond,IN,,,,6518.0
+Norfolk State University,VA,0.8777,927.0,5392.0,10456.0
+Yeshiva Gedolah Tiferes Boruch,NJ,0.8929,,81.0,10440.0
+Bryan College-Dayton,TN,,,814.0,22000.0
+Valdosta State University,GA,0.7229,1013.0,6622.0,"$6,124"
+High Point University,NC,0.7531,1288.0,5129.0,49146.0
+University of Idaho,ID,0.7553000000000001,1116.0,7747.0,9400.0
+Purdue University - Purdue Polytechnic Vincennes,IN,,,,7658.0
+HCI College,FL,,,166.0,20838.0
+Columbus College of Art & Design,OH,0.6766,,882.0,42200.0
+University of Mobile,AL,0.7789,1220.0,1307.0,27930.0
+Gavilan College,CA,,,4786.0,1444.0
+Choffin Career  and Technical Center,OH,1.0,,50.0,15222.0
+Concordia University-Chicago,IL,0.9279000000000001,,1323.0,38798.0
+Glendale Community College,AZ,,,11975.0,2358.0
+Texas Christian University,TX,0.4449,1298.0,11026.0,"$63,590"
+Baker College,MI,0.8187000000000001,1080.0,3026.0,13200.0
+Southern Illinois University-Carbondale,IL,0.8688,1055.0,8494.0,13544.0
+Toccoa Falls College,GA,0.6596000000000001,1130.0,875.0,24950.0
+St Paul's School of Nursing-Staten Island,NY,,,656.0,17988.0
+CUNY Bronx Community College,NY,,,5964.0,"$5,206"
+Design Institute of San Diego,CA,1.0,,77.0,29350.0
+University of Puerto Rico-Rio Piedras,PR,0.5459,,8572.0,"$5,354"
+New England College,NH,0.9213,,1022.0,"$43,484"
+Case Western Reserve University,OH,0.3654,1513.0,6437.0,69270.0
+University of Minnesota-Twin Cities,MN,0.7975,1362.0,31855.0,18482.0
+University of San Francisco,CA,0.6171,1295.0,5287.0,62462.0
+Canada College,CA,,,5175.0,"$1,332"
+James Sprunt Community College,NC,,,799.0,2592.0
+Saint Louis Community College,MO,,,11788.0,3660.0
+Livingstone College,NC,0.5925,,924.0,18296.0
+Purdue University-Main Campus,IN,0.49870000000000003,1364.0,44503.0,"$9,992"
+Mayo Clinic College of Medicine and Science - Arizona,AZ,,,,3189.0
+Niagara University,NY,0.8737,1168.0,2653.0,40405.0
+Labette Community College,KS,,,801.0,"$4,160"
+Lindenwood University,MO,0.5684,1190.0,4624.0,22794.0
+Chattanooga College Medical Dental and & Technical Careers,TN,,,252.0,"$12,709"
+University of Maryland-Baltimore County,MD,0.7243,1323.0,10701.0,13679.0
+Dominican University of California,CA,0.835,1290.0,1114.0,53700.0
+Saint Anselm College,NH,0.7805000000000001,1201.0,2087.0,50580.0
+Salem Community College,NJ,,,910.0,6570.0
+Lasell University,MA,0.8122,1100.0,1226.0,28392.0
+SUNY Old Westbury,NY,0.8363,,4162.0,8422.0
+ATA College,OK,,,193.0,18850.0
+Porter and Chester Institute - Brockton,MA,,,,15856.0
+Grand Valley State University,MI,0.8302,1074.0,18854.0,15872.0
+Parker University,TX,,,607.0,18523.0
+University of Hawaii-West Oahu,HI,0.9534,985.0,2519.0,"$7,728"
+Monmouth College,IL,0.9093,1128.0,702.0,"$45,802"
+Lakeshore Technical College,WI,,,1886.0,"$4,953"
+Mars Hill University,NC,0.679,,1044.0,38868.0
+Cleveland Institute of Music,OH,0.4731,,159.0,55510.0
+South University-Tampa,FL,,,388.0,18145.0
+Concordia University-Saint Paul,MN,0.7887000000000001,,3018.0,"$26,400"
+Seattle Film Institute,WA,,,65.0,33000.0
+Lamar State College-Orange,TX,,,1391.0,"$3,540"
+Patrick & Henry Community College,VA,,,1350.0,5149.0
+Hawaii Tokai International College,HI,0.7778,,24.0,16560.0
+Shoreline College,WA,,,3046.0,5232.0
+Massachusetts College of Liberal Arts,MA,0.8974000000000001,,713.0,12748.0
+Messenger College,TX,0.375,,24.0,11620.0
+Arkansas Baptist College,AR,,,342.0,8760.0
+Flathead Valley Community College,MT,,,1202.0,"$5,024"
+Santa Barbara City College,CA,,,9889.0,1242.0
+Ohio State University-Mansfield Campus,OH,,,736.0,"$9,772"
+Purdue University - Purdue Polytechnic Kokomo,IN,,,,"$6,518"
+Williamsburg Technical College,SC,,,448.0,4780.0
+Sandhills Community College,NC,,,2539.0,2040.0
+Rockland Community College,NY,,,3834.0,"$6,924"
+River Parishes Community College,LA,,,1880.0,4834.0
+Quinsigamond Community College,MA,,,6447.0,"$6,376"
+Southeastern University,FL,0.5298,,4813.0,33740.0
+Shepherd University,WV,0.9678,1034.0,2344.0,9404.0
+Mildred Elley School-Albany Campus,NY,,,369.0,15865.0
+Union Commonwealth University,KY,0.6315000000000001,980.0,746.0,31809.0
+International Baptist College and Seminary,AZ,,,43.0,14100.0
+Cayuga Onondaga BOCES-Practical Nursing Program,NY,0.42860000000000004,,32.0,"$15,310"
+Kansas City Art Institute,MO,0.5476,,812.0,45674.0
+Strayer University-North Dallas,TX,,,,13920.0
+Delta State University,MS,1.0,1050.0,1620.0,"$8,605"
+CUNY City College,NY,0.6002000000000001,1260.0,12505.0,7340.0
+Riverland Community College,MN,,,2003.0,6576.0
+Dickinson College,PA,0.4209,1391.0,2273.0,"$68,580"
+Occidental College,CA,0.44170000000000004,1452.0,1877.0,68704.0
+American University,DC,0.6196,1381.0,7266.0,"$62,242"
+Purdue University Northwest,IN,0.7236,1024.0,5671.0,8675.0
+Manchester University,IN,0.7106,,936.0,"$38,594"
+Post University,CT,,,13603.0,16499.0
+Kent State University at Geauga,OH,,,1601.0,7716.0
+York Technical College,SC,,,3816.0,8064.0
+Central Oregon Community College,OR,,,3789.0,"$5,211"
+College of Marin,CA,,,4042.0,1558.0
+Mid-America College of Funeral Service,IN,,,279.0,20800.0
+North Carolina Central University,NC,0.8696,1050.0,6081.0,6733.0
+College of the Albemarle,NC,,,2001.0,2273.0
+Bay Mills Community College,MI,,,662.0,3480.0
+Louisburg College,NC,0.5581,,402.0,25540.0
+Nash Community College,NC,,,1689.0,2800.0
+Stevens Institute of Technology,NJ,0.4758,1446.0,4222.0,65606.0
+Fisher College,MA,0.7068,,1167.0,36724.0
+Concordia University-Irvine,CA,0.6599,,1536.0,"$44,500"
+Yeshiva Yesodei Hatorah,NJ,0.8519,,75.0,12500.0
+Reedley College,CA,,,5504.0,1334.0
+University of California-Irvine,CA,0.2857,,30197.0,16235.0
+Lindsey Wilson University,KY,,,1585.0,28392.0
+Kirtland Community College,MI,,,1023.0,5370.0
+Bryant & Stratton College-Greece,NY,,,363.0,19091.0
+Augusta University,GA,0.8641000000000001,1070.0,5613.0,8414.0
+Pitt Community College,NC,,,5317.0,2680.0
+SUNY Maritime College,NY,0.7241000000000001,1214.0,1285.0,8571.0
+Arkansas Northeastern College,AR,,,756.0,"$2,960"
+Arizona College of Nursing-Fort Lauderdale,FL,,,428.0,26093.0
+Charleston Southern University,SC,0.9646,1059.0,2893.0,34080.0
+Mendocino College,CA,,,2870.0,"$1,414"
+Chamberlain University-Florida,FL,0.9091,,821.0,20845.0
+Yeshivas Be'er Yitzchok,NJ,0.8621000000000001,,90.0,"$11,450"
+Ridge Technical College,FL,,,407.0,3930.0
+Berry College,GA,0.64,1220.0,2245.0,43086.0
+Inter American University of Puerto Rico-Fajardo,PR,0.2654,,1072.0,5780.0
+Minnesota North College - Rainy River,MN,,,,6291.0
+West Virginia Northern Community College,WV,,,1014.0,4917.0
+Summit Christian College,NE,0.4167,,21.0,8758.0
+Talladega College,AL,0.8542000000000001,,701.0,"$15,650"
+H Councill Trenholm State Community College,AL,,,1674.0,5610.0
+Culinary Institute Inc,TX,,,313.0,18748.0
+Aims Community College,CO,,,3635.0,2426.0
+Ulster County Community College,NY,,,1341.0,6866.0
+Sullivan County Community College,NY,,,836.0,6468.0
+University of the Pacific,CA,0.7132000000000001,1346.0,3204.0,58844.0
+Massachusetts College of Pharmacy and Health Sciences,MA,0.8521000000000001,1269.0,3451.0,42480.0
+Bemidji State University,MN,0.5598000000000001,1090.0,3139.0,10868.0
+University of Massachusetts-Dartmouth,MA,0.9064000000000001,1182.0,5221.0,"$16,233"
+Aultman College of Nursing and Health Sciences,OH,0.45880000000000004,1020.0,280.0,"$20,800"
+Saint Charles Borromeo Seminary-Overbrook,PA,1.0,,38.0,26805.0
+University of Arizona,AZ,0.8614,1246.0,42537.0,13906.0
+Worcester Polytechnic Institute,MA,0.6016,,5447.0,"$63,246"
+University of Arkansas Grantham,AR,,,2833.0,8520.0
+Lawrence Memorial Hospital School of Nursing,MA,,,174.0,28783.0
+Colgate University,NY,0.1388,1508.0,3180.0,"$73,646"
+Paul D Camp Community College,VA,,,613.0,5159.0
+Pennsylvania State University-Penn State New Kensington,PA,0.9529000000000001,1190.0,416.0,"$14,440"
+Penn Commercial Business/Technical School,PA,0.5584,,265.0,13882.0
+Washburn Institute of Technology,KS,,,615.0,"$5,684"
+North Georgia Technical College,GA,,,1910.0,"$3,330"
+Universidad Teologica del Caribe,PR,,,173.0,"$6,660"
+Marymount Manhattan College,NY,0.8261000000000001,1214.0,1577.0,43546.0
+Solano Community College,CA,,,8061.0,1172.0
+West Virginia Junior College-United Career Institute,PA,,,61.0,14403.0
+Schiller International University,FL,,,43.0,13680.0
+Elon University,NC,0.6635,1208.0,6452.0,48723.0
+Kennesaw State University,GA,0.6919000000000001,1113.0,41254.0,5808.0
+Edgewood University,WI,0.7573000000000001,,1107.0,"$37,120"
+United International College,FL,,,113.0,"$11,191"
+Evangel University,MO,0.7161000000000001,1188.0,1229.0,30174.0
+George Fox University,OR,0.9351,1197.0,2699.0,44430.0
+Mech-Tech College,PR,,,2302.0,11394.0
+Panola College,TX,,,1388.0,2622.0
+Texas Tech University,TX,0.7265,1190.0,32394.0,11852.0
+Washington University in St Louis,MO,0.1206,1530.0,7857.0,69594.0
+University of Nebraska at Omaha,NE,0.8698,1120.0,11488.0,9232.0
+Champlain College,VT,0.8292,1312.0,2752.0,50000.0
+United States Air Force Academy,CO,0.1409,1350.0,4114.0,0.0
+Columbia Basin College,WA,,,4640.0,6744.0
+Southcentral Kentucky Community and Technical College,KY,,,3308.0,4872.0
+Cuyamaca College,CA,,,7177.0,1340.0
+Hilbert College,NY,0.972,,921.0,35530.0
+University of Dubuque,IA,0.8863000000000001,1110.0,1440.0,44190.0
+Bryn Athyn College of the New Church,PA,0.8294,,244.0,30363.0
+Citadel Military College of South Carolina,SC,0.2272,1208.0,2705.0,"$12,570"
+Salish Kootenai College,MT,,,580.0,"$4,485"
+Adelphi University,NY,0.6591,1219.0,5276.0,52050.0
+Premiere International College,FL,,,88.0,23140.0
+Vet Tech Institute,PA,0.7755000000000001,,183.0,"$17,540"
+The Evergreen State College,WA,0.9637,1216.0,2160.0,9537.0
+Morgan Community College,CO,,,634.0,4398.0
+Menlo College,CA,0.6847000000000001,,752.0,56320.0
+Nicolet Area Technical College,WI,,,663.0,4951.0
+Muskingum University,OH,0.8184,1017.0,1376.0,"$33,579"
+Arizona College of Nursing-Southfield,MI,1.0,,594.0,25667.0
+Nashua Community College,NH,,,1135.0,7590.0
+NorthWest Arkansas Community College,AR,,,4953.0,4380.0
+San Jacinto College-South Campus,TX,,,,2490.0
+Columbia-Greene Community College,NY,,,876.0,"$6,354"
+North Shore Community College,MA,,,4393.0,"$5,448"
+Grace School of Theology,TX,,,229.0,7720.0
+Tougaloo College,MS,0.5985,,639.0,12628.0
+Andrews University,MI,0.8185,1150.0,1224.0,"$36,454"
+Mountain Empire Community College,VA,,,1282.0,5154.0
+Yeshiva Karlin Stolin,NY,,,139.0,14000.0
+Illinois Institute of Technology,IL,0.5493,1311.0,2833.0,53398.0
+California State University-Los Angeles,CA,0.9125000000000001,,19562.0,7530.0
+Jna Institute of Culinary Arts,PA,,,15.0,14575.0
+Nebraska Wesleyan University,NE,0.7982,1189.0,1453.0,"$45,342"
+Pennsylvania State University-Penn State Hazleton,PA,0.9641000000000001,1200.0,501.0,15240.0
+University of Michigan-Dearborn,MI,0.5561,1115.0,5952.0,16240.0
+Salem University,WV,,,892.0,11900.0
+San Francisco Bay University,CA,0.9578000000000001,,126.0,10810.0
+Andrew College,GA,0.45730000000000004,,473.0,19704.0
+Florida Memorial University,FL,0.8526,,1183.0,20174.0
+Community College of Aurora,CO,,,3250.0,4622.0
+SAE Institute of Technology-Nashville,TN,,,1712.0,17514.0
+DeVry University-Illinois,IL,0.9838,868.0,27825.0,15992.0
+New York Institute of Technology,NY,0.8102,1311.0,3440.0,48600.0
+LIM College,NY,0.9590000000000001,1035.0,1187.0,34676.0
+The University of Texas at Tyler,TX,0.9402,1114.0,7440.0,9736.0
+South Piedmont Community College,NC,,,1833.0,"$2,022"
+Boston University,MA,0.1111,1480.0,18248.0,71372.0
+Marine Trades Institute,MI,,,26.0,28200.0
+Cankdeska Cikana Community College,ND,,,222.0,3950.0
+Montana State University-Northern,MT,,,761.0,"$7,496"
+Oak Hills Christian College,MN,,,75.0,19960.0
+University of Health Sciences and Pharmacy in St. Louis,MO,0.8984000000000001,1131.0,337.0,33189.0
+North Seattle College,WA,,,3074.0,4935.0
+Claremont McKenna College,CA,0.0959,1527.0,1388.0,72120.0
+University of Portland,OR,0.8917,1277.0,2957.0,60100.0
+Pennsylvania State University-Penn State Shenango,PA,0.922,,256.0,14052.0
+East Texas Baptist University,TX,0.5776,,1352.0,31760.0
+University of North Carolina at Chapel Hill,NC,0.1534,1439.0,20752.0,9095.0
+Aviation Institute of Maintenance-Norfolk,VA,,,270.0,16757.0
+Lawrence Technological University,MI,0.559,,1668.0,45840.0
+University of the Southwest,NM,,,346.0,17582.0
+Southwestern Community College,NC,,,1249.0,2448.0
+Harrisburg Area Community College-Lebanon,PA,,,,7193.0
+Southern Wesleyan University,SC,0.9953000000000001,1140.0,747.0,30550.0
+McMurry University,TX,0.5704,1043.0,1176.0,33634.0
+Morris College,SC,,,383.0,16728.0
+George C Wallace Community College-Dothan,AL,,,3017.0,5400.0
+NUC University - IBC Technical Division - Guayama,PR,,,,9400.0
+Charles R Drew University of Medicine and Science,CA,0.3874,,282.0,23407.0
+Uta Mesivta of Kiryas Joel,NY,,,2957.0,16000.0
+M State - Detroit Lakes Campus,MN,,,,6041.0
+Adams State University,CO,,,1250.0,"$9,968"
+Neumann University,PA,0.8128000000000001,,1533.0,40272.0
+Florida Atlantic University,FL,0.6613,1127.0,23757.0,4879.0
+College of Staten Island CUNY,NY,0.9234,1040.0,9657.0,7490.0
+Bolivar Technical College,MO,0.9545,,144.0,29925.0
+Aviation Institute of Maintenance-Teterboro,NJ,,,695.0,16757.0
+Saint Elizabeth University,NJ,0.7103,,557.0,37763.0
+Tallahassee State College,FL,,,11053.0,2622.0
+Pennsylvania State University-Penn State Brandywine,PA,0.9811000000000001,1200.0,1223.0,15240.0
+CUNY Queensborough Community College,NY,,,8940.0,"$5,210"
+Mount Holyoke College,MA,0.3603,1463.0,2169.0,68054.0
+Raritan Valley Community College,NJ,,,5416.0,5955.0
+Cayuga County Community College,NY,,,1187.0,7224.0
+Marshalltown Community College,IA,,,788.0,5664.0
+Felician University,NJ,,,1774.0,40840.0
+Harrisburg Area Community College-Lancaster,PA,,,,7193.0
+Virginia Polytechnic Institute and State University,VA,0.5478000000000001,1364.0,30923.0,"$16,450"
+West Los Angeles College,CA,,,7284.0,"$1,238"
+Meredith College,NC,0.7418,1204.0,1188.0,"$47,448"
+Capitol Technology University,MD,0.7435,,315.0,28258.0
+Coker University,SC,0.9396,,840.0,34249.0
+Springfield College,MA,0.7189,1275.0,1751.0,46700.0
+Middlesex College,NJ,,,8469.0,"$5,004"
+Eastern Arizona College,AZ,,,2643.0,2352.0
+Gannon University,PA,0.7416,,2365.0,"$42,641"
+SUNY College of Technology at Canton,NY,0.9215000000000001,,2741.0,8742.0
+National University,CA,,,10794.0,13284.0
+American Educational College,PR,,,168.0,8306.0
+Central College,IA,0.8617,1147.0,1070.0,21934.0
+Ithaca College,NY,0.6901,1312.0,4242.0,56752.0
+Elgin Community College,IL,,,6648.0,"$3,324"
+Latin American Bible Institute,CA,0.5455,,111.0,15460.0
+Torah Temimah Talmudical Seminary,NY,0.5556,,82.0,"$9,600"
+Baker University,KS,0.9419000000000001,,1100.0,"$36,000"
+Baptist Health College Little Rock,AR,0.9545,,569.0,15450.0
+Illinois Eastern Community Colleges-Wabash Valley College,IL,,,,5260.0
+Diverse Media Institute,MN,,,8.0,"$13,500"
+Union University,TN,0.6041000000000001,1256.0,1607.0,41470.0
+University of Providence,MT,0.5028,980.0,528.0,31348.0
+Plaza College,NY,0.30000000000000004,,984.0,"$15,450"
+Bais HaMedrash and Mesivta of Baltimore,MD,1.0,,87.0,13400.0
+Florida Polytechnic University,FL,0.5752,1268.0,1689.0,4940.0
+Dorsey College-Woodhaven,MI,,,223.0,17640.0
+Lane Community College,OR,,,6064.0,6484.0
+St. Thomas Aquinas College,NY,0.9305,1000.0,972.0,"$41,100"
+Midwestern Baptist Theological Seminary,MO,0.964,,747.0,10560.0
+Eagle Gate College-Murray,UT,,,351.0,16606.0
+The University of Tennessee-Chattanooga,TN,0.8109000000000001,1147.0,10074.0,"$10,762"
+Mayo Clinic College of Medicine and Science,MN,0.3901,,309.0,"$3,189"
+San Diego Mesa College,CA,,,16098.0,1154.0
+Porterville College,CA,,,2834.0,1438.0
+Heartland Community College,IL,,,2997.0,5610.0
+Chamberlain University-North Carolina,NC,1.0,,202.0,"$21,655"
+Indiana University-South Bend,IN,0.8384,1081.0,3933.0,8424.0
+Independence Community College,KS,,,486.0,4560.0
+Daytona State College,FL,,,10176.0,3106.0
+Harvard University,MA,0.036500000000000005,1553.0,7601.0,64796.0
+West Georgia Technical College,GA,,,5163.0,3410.0
+Howard College,TX,,,1611.0,2766.0
+Clear Creek Baptist Bible College,KY,,,159.0,10995.0
+Whatcom Community College,WA,,,2378.0,5460.0
+Jones County Junior College,MS,,,3535.0,4885.0
+Spelman College,GA,0.2487,1220.0,3414.0,"$32,470"
+Young Harris College,GA,0.6264000000000001,,755.0,33950.0
+Troy University-Dothan Campus,AL,,,,"$10,704"
+Full Sail University,FL,,,25777.0,27145.0
+Yeshiva Ohr Yisrael,NY,0.5,,23.0,10200.0
+Lake Tahoe Community College,CA,,,3660.0,1131.0
+ATA Career Education,FL,,,201.0,"$14,895"
+Horizon University,IN,,,63.0,9840.0
+St. John Fisher University,NY,0.664,1214.0,2565.0,43174.0
+Rasmussen University-Eagan,MN,,,,11843.0
+Westfield State University,MA,0.8141,,3615.0,12616.0
+Catholic International University,WV,,,116.0,10488.0
+Puerto Rico Conservatory of Music,PR,0.7835000000000001,,307.0,"$3,370"
+Mid-America Christian University,OK,0.9176000000000001,1020.0,1666.0,22356.0
+College of Business and Technology,FL,,,508.0,14030.0
+Simpson College,IA,0.8622000000000001,1440.0,1227.0,"$48,988"
+Chamberlain University-Michigan,MI,0.8571000000000001,,629.0,21655.0
+Methodist College,IL,0.3889,,245.0,"$18,318"
+Clovis Community College,CA,,,7956.0,"$1,334"
+HCI College - Fort Lauderdale Campus,FL,,,,20838.0
+City University of Seattle,WA,,,1137.0,14100.0
+University of Science and Arts of Oklahoma,OK,0.6582,1152.0,941.0,"$9,000"
+Brigham Young University-Idaho,ID,0.9575,1118.0,44397.0,4944.0
+North Central Texas College,TX,,,5863.0,5088.0
+Alabama A & M University,AL,0.5795,938.0,6124.0,10558.0
+Chemeketa Community College,OR,,,6610.0,6570.0
+Culinary Institute of America at Greystone,CA,,,,41285.0
+New College of Florida,FL,0.732,1150.0,843.0,6916.0
+Bridgewater State University,MA,0.8781,1180.0,7829.0,12194.0
+Southern Virginia University,VA,0.9642000000000001,,936.0,21380.0
+Monterey Peninsula College,CA,,,5624.0,1188.0
+Fortis College-Columbia,SC,,,582.0,15535.0
+Kennebec Valley Community College,ME,,,1597.0,4156.0
+Columbia International University,SC,0.9447000000000001,,716.0,27900.0
+Iowa Central Community College,IA,,,3103.0,"$7,050"
+University of New Mexico-Gallup Campus,NM,,,808.0,"$2,906"
+San Diego Christian College,CA,0.30810000000000004,,87.0,29448.0
+Rio Hondo College,CA,,,15684.0,1388.0
+College of Micronesia-FSM,FM,0.8707,,1729.0,5050.0
+California College of Music,CA,1.0,,60.0,"$24,800"
+New Saint Andrews College,ID,0.8389000000000001,1262.0,305.0,18000.0
+Muhlenberg College,PA,0.7199,1343.0,1727.0,65310.0
+Texas A & M University-Corpus Christi,TX,0.8858,1086.0,8034.0,9748.0
+California Indian Nations College,CA,,,142.0,7680.0
+Eastern Florida State College,FL,,,10490.0,"$2,496"
+Davenport University,MI,0.9784,,3134.0,25562.0
+Laguna College of Art and Design,CA,0.9432,,746.0,39376.0
+United States Military Academy,NY,0.1245,1355.0,4408.0,0.0
+St Clair County Community College,MI,,,2138.0,"$5,346"
+Oklahoma State University-Main Campus,OK,0.7504000000000001,1150.0,21773.0,10444.0
+Monmouth University,NJ,0.8902,1223.0,3684.0,48299.0
+ATA College,KY,,,363.0,"$14,200"
+Westminster College,PA,0.9256000000000001,,1041.0,"$41,100"
+Caribbean Forensic and Technical College,PR,,,381.0,8700.0
+ECPI University,VA,0.7452000000000001,,12090.0,18484.0
+Florida Gateway College,FL,,,2301.0,"$3,100"
+Hamline University,MN,0.8763000000000001,1160.0,1776.0,"$51,994"
+Montgomery College,MD,,,13773.0,"$5,394"
+Rabbinical College Beth Shraga,NY,0.9167000000000001,,52.0,17550.0
+Odessa College,TX,,,4654.0,2688.0
+Florida College,FL,0.6966,1108.0,588.0,21628.0
+Yeshiva Gedolah of Woodlake Village,NJ,0.8372,,87.0,9200.0
+Bais Binyomin Academy,NY,1.0,,46.0,"$9,650"
+Fortis College-Columbus,OH,,,766.0,"$15,585"
+Florence-Darlington Technical College,SC,,,3055.0,"$4,636"
+Yeshiva Chemdas Hatorah,NJ,0.8,,72.0,12150.0
+Saint Norbert College,WI,0.8574,1182.0,1662.0,46696.0
+Ave Maria University,FL,0.41390000000000005,,1298.0,31712.0
+Baker College - Royal Oak Campus,MI,,,,"$13,200"
+River Valley Community College,NH,,,608.0,7170.0
+Kentucky Mountain Bible College,KY,1.0,1080.0,69.0,10360.0
+Le Moyne-Owen College,TN,0.9923000000000001,,581.0,12778.0
+Modesto Junior College,CA,,,15109.0,1276.0
+Texas Lutheran University,TX,0.9571000000000001,,1304.0,37800.0
+College of Coastal Georgia,GA,0.9813000000000001,1000.0,2979.0,"$3,616"
+ECPI University-Charleston,SC,,,,18484.0
+Mott Community College,MI,,,5251.0,7009.0
+University of Wisconsin-La Crosse,WI,0.755,1220.0,9277.0,10534.0
+Ana G. Mendez University,FL,,,4763.0,13575.0
+Colby Community College,KS,,,838.0,4260.0
+Carlow University,PA,0.8695,1080.0,1348.0,"$37,132"
+Strayer University-Global Region,DC,,,9376.0,13920.0
+Pontifical Catholic University of Puerto Rico-Arecibo,PR,0.9378000000000001,,273.0,"$6,670"
+University of South Carolina-Salkehatchie,SC,0.7599,,271.0,7558.0
+West Virginia Wesleyan College,WV,0.9334,1052.0,954.0,34416.0
+Illinois Eastern Community Colleges-Frontier Community College,IL,,,,5260.0
+Reinhardt University,GA,0.6154000000000001,,1066.0,32700.0
+Lourdes University,OH,0.7413000000000001,,543.0,29640.0
+Eastern Michigan University,MI,0.7964,1066.0,10055.0,17004.0
+Miami Ad School,FL,,,32.0,19400.0
+Emporia State University,KS,0.9771000000000001,1120.0,2239.0,7226.0
+Hebrew Theological College,IL,0.5714,,90.0,16350.0
+Arizona College of Nursing - Chesapeake,VA,1.0,,149.0,"$25,400"
+University of Washington-Seattle Campus,WA,0.3915,,31942.0,13406.0
+Johnson County Community College,KS,,,11332.0,2424.0
+Warner University,FL,0.42810000000000004,932.0,756.0,31360.0
+Point Park University,PA,0.9691000000000001,,2331.0,"$41,000"
+California Institute of Arts & Technology,CA,,,2112.0,"$22,270"
+Yeshiva Gedolah Keren Hatorah,NJ,0.8571000000000001,,181.0,8350.0
+Ohlone College,CA,,,7099.0,"$1,202"
+Paradise Valley Community College,AZ,,,5117.0,2358.0
+Ivy Tech Community College-Lafayette,IN,,,,"$5,154"
+Rasmussen University-North Orlando,FL,,,,15138.0
+Dayton School of Medical Massage-Lima,OH,,,,18623.0
+Northwood Technical College,WI,,,2149.0,5044.0
+Calumet College of Saint Joseph,IN,,,529.0,"$24,820"
+Slippery Rock University of Pennsylvania,PA,0.7147,1095.0,6788.0,10906.0
+Cape Cod Community College,MA,,,2911.0,6120.0
+Illinois Eastern Community Colleges-Lincoln Trail College,IL,,,,"$5,260"
+Glen Oaks Community College,MI,,,600.0,4272.0
+Eastern Mennonite University,VA,1.0,,754.0,"$45,650"
+ECPI University-Culinary Institute of Virginia,VA,,,,18484.0
+City Colleges of Chicago-Harold Washington College,IL,,,4207.0,4710.0
+Southeastern Free Will Baptist Bible College,NC,,,64.0,"$14,553"
+Pontifical Catholic University of Puerto Rico-Ponce,PR,0.9808,1300.0,3874.0,"$6,770"
+Santa Clara University,CA,0.48,1426.0,6552.0,63513.0
+Martin Community College,NC,,,313.0,"$2,523"
+Clayton  State University,GA,0.6845,958.0,4348.0,5240.0
+Auburn University,AL,0.4592,1345.0,26816.0,"$13,318"
+Lansdale School of Business,PA,,,93.0,12150.0
+Rabbi Jacob Joseph School,NJ,0.9167000000000001,,115.0,12950.0
+Peninsula College,WA,,,1263.0,5005.0
+M State - Moorhead Campus,MN,,,,6242.0
+Virginia Christian College,VA,,,,3847.0
+Loras College,IA,0.9986,,1083.0,41418.0
+Southeastern Baptist Theological Seminary - Lowell Correctional Institution,FL,,,,14472.0
+Saint Martin's University,WA,0.898,1093.0,1158.0,46856.0
+Merrimack College,MA,0.7002,,3916.0,55852.0
+University of Maine at Farmington,ME,0.9672000000000001,1130.0,1140.0,11658.0
+Virginia University of Lynchburg,VA,,,125.0,11360.0
+South Hills School of Business and Technology-Altoona,PA,,,,19794.0
+University of Arkansas Community College-Batesville,AR,,,751.0,3750.0
+Stillman College,AL,0.6225,,706.0,"$12,700"
+Porter and Chester Institute - New London,CT,,,,15856.0
+New River Community and Technical College,WV,,,770.0,5360.0
+Northwest Mississippi Community College,MS,,,5452.0,3940.0
+Lawson State Community College,AL,,,2900.0,5215.0
+York University,NE,0.5188,1022.0,428.0,23800.0
+Telshe Yeshiva-Chicago,IL,1.0,,78.0,16000.0
+Touro University,NY,0.6083000000000001,1348.0,4040.0,23100.0
+Brightpoint Community College,VA,,,5792.0,5230.0
+Arizona College of Nursing-Tampa,FL,1.0,,335.0,23213.0
+Oakland University,MI,0.8784000000000001,1120.0,12351.0,16176.0
+Washington State College of Ohio,OH,,,1484.0,4128.0
+Dallas Institute of Funeral Service,TX,,,454.0,17640.0
+Alma College,MI,0.5703,,1148.0,51523.0
+Rabbinical College Ohr Yisroel,NY,,,114.0,9000.0
+Mohave Community College,AZ,,,3216.0,2280.0
+Northern Wyoming Community College District,WY,,,1610.0,4830.0
+University of Virginia-Main Campus,VA,0.1681,1480.0,17597.0,22431.0
+Palo Alto College,TX,,,8801.0,3412.0
+Porter and Chester Institute of Worcester,MA,,,,15856.0
+National American University-Rapid City,SD,,,764.0,16065.0
+University of Montevallo,AL,0.5385,,2151.0,14416.0
+Moberly Area Community College,MO,,,3100.0,4200.0
+University of Wisconsin-Stout,WI,0.8767,1150.0,5842.0,"$11,196"
+Bellarmine University,KY,0.8611000000000001,1210.0,2161.0,50490.0
+Graham Hospital School of Nursing,IL,1.0,,40.0,"$8,417"
+Institute of Medical Ultrasound,GA,,,50.0,34152.0
+Boise State University,ID,0.8721,,17674.0,9364.0
+Arizona State University-Polytechnic,AZ,,,,12975.0
+Colorado School of Mines,CO,0.6069,1412.0,6155.0,"$22,658"
+Onondaga Community College,NY,,,4456.0,"$6,212"
+Carroll University,WI,0.6684,1190.0,2523.0,40680.0
+Taylor Business Institute,IL,0.9123,,98.0,12040.0
+Pillar College,NJ,,,498.0,"$27,352"
+Fond du Lac Tribal and Community College,MN,,,557.0,6222.0
+Taylor College,FL,,,308.0,13924.0
+The University of Tennessee-Martin,TN,0.882,1120.0,4866.0,10824.0
+Williston State College,ND,,,651.0,6436.0
+Rhode Island College,RI,0.9182,990.0,5049.0,11709.0
+Ohr Hameir Theological Seminary,NY,1.0,,100.0,10300.0
+Baldwin Wallace University,OH,0.757,1194.0,2842.0,41386.0
+LeTourneau University,TX,0.3801,1208.0,1468.0,38290.0
+Dartmouth College,NH,0.054,1534.0,4541.0,71525.0
+North Idaho College,ID,,,2619.0,3528.0
+Fortis College-Cuyahoga Falls,OH,,,583.0,"$15,011"
+Tyler Junior College,TX,,,9087.0,"$2,424"
+Berkeley College-New York,NY,,,1449.0,"$30,880"
+Gaston College,NC,,,,"$3,229"
+Gwinnett College-Lilburn,GA,,,156.0,12025.0
+Citrus College,CA,,,8286.0,1254.0
+Strayer University-Augusta Campus,GA,,,,"$13,920"
+Chipola College,FL,,,1312.0,3084.0
+South Suburban College,IL,,,2042.0,5393.0
+Michigan Technological University,MI,0.9243,1258.0,5955.0,19982.0
+Central Piedmont Community College,NC,,,15067.0,2454.0
+Ameritas College,WV,,,181.0,10050.0
+Orion Technical College,IA,,,41.0,"$15,600"
+Georgia Military College - Rockdale,GA,,,,"$8,112"
+American College of the Building Arts,SC,0.4444,1190.0,155.0,21500.0
+Pennsylvania State University-Penn State Abington,PA,0.9677,1181.0,2877.0,"$15,300"
+San Francisco State University,CA,0.9644,,18639.0,"$8,324"
+Pine Technical & Community College,MN,,,574.0,"$4,926"
+Texas Woman's University,TX,0.9612,,8767.0,9000.0
+Ozark Christian College,MO,0.9361,,602.0,16480.0
+Davenport University-Warren Location,MI,,,,"$25,562"
+Indiana Institute of Technology-College of Professional Studies,IN,,,2686.0,9576.0
+City College of San Francisco,CA,,,17348.0,1696.0
+Thomas More University,KY,0.9035000000000001,1180.0,1293.0,41400.0
+Delaware Technical Community College-Stanton/Wilmington,DE,,,,5445.0
+Saint Elizabeth College of Nursing,NY,1.0,,153.0,"$20,180"
+Siena University,NY,0.6902,1254.0,3409.0,"$48,895"
+Albertus Magnus College,CT,0.5931000000000001,,991.0,43118.0
+Herkimer County Community College,NY,,,1168.0,5866.0
+Taylor University,IN,0.7353000000000001,1220.0,2025.0,41350.0
+Columbia College Chicago,IL,0.8946000000000001,,5368.0,37344.0
+Spartanburg Community College,SC,,,5006.0,5246.0
+South University-Richmond,VA,,,232.0,18145.0
+Lubbock Christian University,TX,0.731,1100.0,1252.0,30220.0
+Mississippi Valley State University,MS,0.9238000000000001,870.0,1439.0,7822.0
+Northwest Louisiana Technical Community College,LA,,,866.0,"$4,109"
+Villa Maria College,NY,0.8659,,603.0,28670.0
+Salina Area Technical College,KS,,,330.0,"$7,128"
+Alliant International University-San Diego,CA,0.0,,391.0,15392.0
+Arcadia University,PA,0.8022,1190.0,1948.0,50940.0
+Roosevelt University,IL,0.9716,1011.0,2849.0,23154.0
+Dorsey College-Saginaw,MI,,,183.0,17640.0
+Carl Albert State College,OK,,,1308.0,"$4,380"
+Northeastern Illinois University,IL,0.746,,3982.0,12743.0
+Seminole State College of Florida,FL,,,12864.0,3122.0
+Molloy University,NY,0.8174,1187.0,3162.0,41380.0
+University of the Potomac-Washington DC Campus,DC,,,809.0,6660.0
+University of Iowa,IA,0.8362,1200.0,22264.0,11622.0
+Niagara County Community College,NY,,,3084.0,6990.0
+Wake Technical Community College,NC,,,19675.0,2284.0
+Academy of Interactive Entertainment,LA,0.4258,,89.0,"$26,800"
+Texas Wesleyan University,TX,0.6916,1070.0,1741.0,40844.0
+Potomac State College of West Virginia University,WV,,,853.0,6228.0
+Wilson College,PA,0.9211,1000.0,865.0,27150.0
+East Los Angeles College,CA,,,27753.0,1238.0
+Life University,GA,0.9303,1030.0,893.0,"$15,441"
+Drew University,NJ,0.6783,1227.0,1533.0,"$49,100"
+Kairos University,SD,0.8462000000000001,,82.0,"$3,600"
+Edmonds College,WA,,,3656.0,4953.0
+North Central State College,OH,,,1273.0,4864.0
+ECPI University-Innsbrook,VA,,,,18484.0
+Southern California University of Health Sciences,CA,,,158.0,11100.0
+Wesleyan College,GA,0.591,1075.0,400.0,27650.0
+Coastal Carolina Community College,NC,,,2724.0,2512.0
+Ogeechee Technical College,GA,,,1820.0,3388.0
+UPMC Jameson School of Nursing,PA,0.9956,,326.0,16798.0
+Yeshiva of Far Rockaway Derech Ayson Rabbinical Seminary,NY,0.92,,60.0,11500.0
+Snow College,UT,,,3549.0,4438.0
+Madisonville Community College,KY,,,1841.0,4872.0
+Knox College,IL,0.7079000000000001,1326.0,1127.0,60051.0
+Platt College-Riverside,CA,,,413.0,"$15,451"
+Los Angeles Pacific College,CA,,,78.0,7330.0
+University of California-Santa Cruz,CA,0.6579,,17940.0,16585.0
+Laney College,CA,,,6842.0,1258.0
+Stevens-The Institute of Business & Arts,MO,1.0,,89.0,"$14,332"
+Southwestern Indian Polytechnic Institute,NM,,,215.0,"$1,095"
+West Virginia State University,WV,0.9596,955.0,1321.0,9570.0
+Jones Technical Institute,FL,,,659.0,"$17,755"
+Rosslyn Training Academy of Cosmetology,PR,,,21.0,7277.0
+Shorter University,GA,0.9646,1115.0,1028.0,25216.0
+Saint Joseph Seminary College,LA,,,93.0,29105.0
+NUC University - CCU - Caguas,PR,,,,"$8,400"
+Southeastern Baptist College,MS,1.0,,93.0,7425.0
+Windward Community College,HI,,,1159.0,3194.0
+La Salle University,PA,0.9659000000000001,,1953.0,40000.0
+Little Big Horn College,MT,,,253.0,"$3,200"
+Wellesley College,MA,0.1405,1520.0,2300.0,70144.0
+Our Lady of the Lake University,TX,,,1066.0,32138.0
+Lawrence University,WI,0.6394000000000001,1350.0,1396.0,58794.0
+Greenville University,IL,0.975,1038.0,955.0,33250.0
+Purdue University - Purdue Polytechnic Anderson,IN,,,,"$6,518"
+Fortis College-Norfolk,VA,,,399.0,15381.0
+Aviation Institute of Maintenance-Phoenix,AZ,,,105.0,"$16,657"
+Montreat College,NC,0.6920000000000001,,762.0,37544.0
+Dordt University,IA,0.6847000000000001,1221.0,1597.0,38040.0
+Lincoln Land Community College,IL,,,3976.0,3828.0
+Western Wyoming Community College,WY,,,1319.0,4710.0
+American InterContinental University-Houston,TX,,,94.0,14843.0
+School of the Art Institute of Chicago,IL,0.7747,,2805.0,"$58,220"
+West Coast University-Ontario,CA,,,2671.0,38314.0
+Ilisagvik College,AK,,,126.0,5260.0
+University of Minnesota-Duluth,MN,0.8875000000000001,1251.0,7336.0,15200.0
+Prescott College,AZ,0.9451,,219.0,35685.0
+United States Sports University,AL,0.6137,,228.0,14840.0
+Rose State College,OK,,,4953.0,5144.0
+Danville Community College,VA,,,1306.0,5140.0
+Park University,MO,,,4555.0,18000.0
+Ocean County College,NJ,,,5424.0,5334.0
+Professional University Dr. Carlos J. Borrero Rios,PR,,,7.0,7050.0
+Inter American University of Puerto Rico-San German,PR,0.4248,,2569.0,5780.0
+Iowa Lakes Community College,IA,,,941.0,7616.0
+Kalamazoo Valley Community College,MI,,,4997.0,4242.0
+Linfield University,OR,0.8517,,1621.0,"$52,650"
+West Kentucky Community and Technical College,KY,,,2851.0,4872.0
+St. Joseph's University-New York,NY,0.7205,1190.0,3144.0,38520.0
+Porter and Chester Institute of Waterbury,CT,,,,15856.0
+Allegheny Wesleyan College,OH,,,46.0,"$6,950"
+Wiley University,TX,,,712.0,"$12,500"
+Fortis Institute-Scranton,PA,,,372.0,15433.0
+Saint Peter's University,NJ,0.903,,2135.0,43170.0
+Aviation Institute of Maintenance-Manassas,VA,,,272.0,"$16,757"
+Idaho State University,ID,,,7583.0,8914.0
+San Juan Bautista School of Medicine,PR,1.0,,94.0,6750.0
+Lamar Institute of Technology,TX,,,3055.0,2844.0
+SUNY Oneonta,NY,0.6960000000000001,1230.0,4643.0,8831.0
+Ridgewater College,MN,,,2162.0,6340.0
+North Dakota State College of Science,ND,,,1909.0,"$6,212"
+Lake Area Technical College,SD,,,1812.0,7622.0
+University of Dallas,TX,0.5344,1227.0,1403.0,56630.0
+University of Puget Sound,WA,0.7225,1296.0,1594.0,65886.0
+Seattle Central College,WA,,,3953.0,4935.0
+New Mexico Junior College,NM,,,2175.0,1960.0
+Tarrant County College District,TX,,,42300.0,"$1,998"
+Pathways College,AZ,,,196.0,"$6,180"
+University of Sioux Falls,SD,0.8289000000000001,,1218.0,"$22,900"
+Caribbean University-Ponce,PR,,,414.0,"$8,844"
+Galen Health Institutes-Orlando,FL,,,,18034.0
+Orange Coast College,CA,,,16091.0,1222.0
+Crestpoint University,AZ,,,385.0,7995.0
+Mount Carmel College of Nursing,OH,0.8429000000000001,,532.0,"$28,500"
+Eagle Gate College-Boise Campus,ID,,,594.0,19506.0
+Kansas Christian College,KS,,,143.0,12640.0
+Southwest Wisconsin Technical College,WI,,,1313.0,5618.0
+Western Pennsylvania Hospital School of Nursing,PA,1.0,,164.0,"$14,440"
+Belmont University,TN,0.9528000000000001,1280.0,7137.0,43750.0
+Folsom Lake College,CA,,,9414.0,1288.0
+Purdue University - Purdue Polytechnic South Bend,IN,,,,6518.0
+Curtis Institute of Music,PA,0.0458,,109.0,0.0
+Louisiana State University-Eunice,LA,,,2826.0,4802.0
+Evangel University-College of Online Learning,MO,0.4918,,240.0,"$7,346"
+Sussex County Community College,NJ,,,2086.0,5544.0
+Princeton University,NJ,0.046200000000000005,1553.0,5709.0,65510.0
+Delaware Technical Community College-Owens,DE,,,,5445.0
+Ashland University,OH,0.764,1120.0,2199.0,"$33,220"
+Texas Tech University Health Sciences Center El Paso,TX,,,242.0,14978.0
+Worcester State University,MA,0.8799,1150.0,3930.0,12344.0
+Athens Technical College,GA,,,3318.0,3390.0
+Western Governors University,UT,,,155088.0,8730.0
+University of Jamestown,ND,0.8808,,1041.0,"$25,490"
+Allen University,SC,0.7254,,576.0,14304.0
+University of Massachusetts-Lowell,MA,0.8304,1285.0,11434.0,17664.0
+Mount Saint Mary College,NY,0.8888,1150.0,1148.0,"$45,630"
+Morehead State University,KY,0.7721,,4578.0,10444.0
+Professional Skills Institute,OH,0.8312,,395.0,14369.0
+Towson University,MD,0.8197,1095.0,16136.0,12186.0
+Strayer University-Newport News Campus,VA,,,,13920.0
+Fortis College-Cincinnati,OH,,,500.0,15268.0
+University of the Ozarks,AR,0.5951000000000001,1105.0,767.0,"$26,700"
+University of Michigan-Ann Arbor,MI,0.1564,1465.0,34177.0,18346.0
+Laramie County Community College,WY,,,2799.0,4613.0
+Keuka College,NY,0.6808000000000001,,966.0,41336.0
+NewU University,DC,,,34.0,16500.0
+Epic Bible College & Graduate School,CA,,,66.0,"$15,072"
+Kansas Wesleyan University,KS,0.719,,956.0,36214.0
+Central Arizona College,AZ,,,4912.0,"$2,250"
+North Central Michigan College,MI,,,942.0,5640.0
+Santa Fe Community College,NM,,,3369.0,"$1,908"
+Capital Area Career Center,IL,0.9444,,161.0,12195.0
+CUNY Lehman College,NY,0.5658000000000001,970.0,10696.0,7410.0
+Creighton University,NE,0.7975,1321.0,4348.0,"$50,960"
+NUC University - South Florida,FL,,,,13593.0
+Washington Adventist University,MD,0.46180000000000004,980.0,452.0,26604.0
+Mercy College of Health Sciences,IA,0.9971000000000001,980.0,867.0,18024.0
+Davenport University-Lansing Location,MI,,,,25562.0
+Keiser University - Residential (Flagship),FL,,,,40260.0
+The College of New Jersey,NJ,0.6229,1246.0,7105.0,20378.0
+Defiance College,OH,0.47550000000000003,,499.0,"$29,320"
+Laurel Technical Institute,PA,0.8529,,163.0,13565.0
+Sampson Community College,NC,,,846.0,2877.0
+DeVry University-New Jersey,NJ,1.0,,62.0,15992.0
+Saint Mary's College,IN,0.7597,1246.0,1458.0,55093.0
+Curry College,MA,0.8765000000000001,1125.0,1780.0,49420.0
+Mount St. Joseph University,OH,0.5912000000000001,1183.0,1129.0,39650.0
+Lassen Community College,CA,,,1741.0,"$1,144"
+Howard Payne University,TX,0.6737000000000001,1026.0,713.0,36560.0
+Augustana College,IL,0.6268,1165.0,2490.0,"$53,346"
+CEM College-San Juan,PR,,,119.0,12900.0
+Albion College,MI,0.807,,1300.0,58500.0
+University of Pittsburgh-Pittsburgh Campus,PA,0.5808,1370.0,20370.0,"$22,736"
+Arizona State University Campus Immersion,AZ,0.8989,,64674.0,"$12,975"
+Cuesta College,CA,,,7180.0,"$1,350"
+Yeshivath Beth Moshe,PA,1.0,,34.0,10800.0
+Dakota Wesleyan University,SD,0.7338,,670.0,34540.0
+Ricketts Great Books College,NE,,,0.0,$0
+Bryant & Stratton College-Virginia Beach,VA,,,1709.0,18640.0
+Pennsylvania Western University,PA,0.9433,1063.0,7451.0,"$12,075"
+Troy University-Montgomery Campus,AL,,,,10704.0
+Catawba College,NC,0.7521,1096.0,1235.0,35500.0
+Saint Leo University,FL,0.784,,6721.0,30750.0
+Binghamton University,NY,0.3861,1415.0,14655.0,10567.0
+Clarendon College,TX,,,1520.0,3720.0
+University of Memphis,TN,0.7203,1088.0,12701.0,"$11,256"
+Long Beach City College,CA,,,22427.0,1560.0
+Mercer University,GA,0.6889000000000001,1271.0,4500.0,"$43,570"
+University of Holy Cross,LA,0.7366,,471.0,17206.0
+Duquesne University,PA,0.8356,1276.0,5350.0,51068.0
+San Juan College,NM,,,4304.0,2315.0
+Northeast Wisconsin Technical College,WI,,,5704.0,"$5,137"
+Atlantic University,PR,,,1451.0,8928.0
+Ripon College,WI,0.7984,1176.0,688.0,"$53,250"
+University of Evansville,IN,0.776,,1539.0,46014.0
+Eastern Wyoming College,WY,,,482.0,4470.0
+Humphreys University,CA,,,149.0,13500.0
+American Institute of Alternative Medicine,OH,0.7829,,231.0,21747.0
+Northern Arizona University,AZ,0.8961,,22903.0,"$13,439"
+Briar Cliff University,IA,,,624.0,39064.0
+Montgomery Community College,NC,,,852.0,2538.0
+Vet Tech Institute of Houston,TX,0.8095,,200.0,16544.0
+Aviation Institute of Maintenance-Chicago,IL,,,333.0,"$16,657"
+Abraham Lincoln University,CA,,,25.0,"$10,440"
+Porter & Chester Institute of Hamden,CT,,,402.0,"$14,337"
+Florida International University,FL,0.5466,1163.0,39508.0,6565.0
+SUM Bible College and Theological Seminary,CA,0.4068,,198.0,5660.0
+Farmingdale State College,NY,0.6329,1147.0,9552.0,"$8,626"
+Durham Technical Community College,NC,,,3890.0,"$1,986"
+Maryville College,TN,0.6092000000000001,,1005.0,40658.0
+Harvey Mudd College,CA,0.12660000000000002,1545.0,921.0,73100.0
+Southern West Virginia Community and Technical College,WV,,,1064.0,5424.0
+Leeward Community College,HI,,,3438.0,"$3,214"
+Southwestern College,CA,,,18614.0,1356.0
+DePaul University,IL,0.7589,1262.0,14090.0,"$47,676"
+The Master's University and Seminary,CA,0.8402000000000001,,1622.0,"$40,910"
+East Carolina University,NC,0.8921,1180.0,19896.0,7438.0
+Be'er Yaakov Talmudic Seminary,NY,,,765.0,12450.0
+University of the Virgin Islands-Albert A. Sheen,VI,,,,5957.0
+White Earth Tribal and Community College,MN,,,110.0,5262.0
+Faulkner University,AL,0.7307,1020.0,1549.0,26590.0
+Phillips Community College of the University of Arkansas,AR,,,614.0,3470.0
+Drury University-College of Continuing Professional Studies,MO,,,632.0,8054.0
+Central Georgia Technical College,GA,,,6174.0,3448.0
+Virginia Union University,VA,0.9799,850.0,1203.0,"$19,660"
+Commonwealth Technical Institute,PA,,,129.0,21636.0
+Concordia University Texas,TX,0.9125000000000001,,1185.0,25000.0
+Texas A & M International University,TX,0.44370000000000004,993.0,6667.0,7893.0
+Hawaii Medical College,HI,,,194.0,"$25,927"
+Rowan University,NJ,0.7766000000000001,1212.0,15841.0,"$17,428"
+UCNJ Union College of Union County New Jersey,NJ,,,7939.0,5390.0
+St. John Vianney College Seminary,FL,0.9286000000000001,,77.0,"$25,500"
+Agnes Scott College,GA,0.6215,1260.0,836.0,52552.0
+University of North Carolina at Charlotte,NC,0.796,1231.0,24453.0,7317.0
+Herzing University-Akron,OH,0.9457000000000001,,391.0,13820.0
