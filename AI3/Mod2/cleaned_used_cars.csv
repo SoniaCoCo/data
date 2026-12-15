@@ -1,0 +1,1001 @@
+brand,model,model_year,milage,fuel_type,ext_col,int_col,accident,clean_title,price
+Audi,Q8 3.0T Premium,2019,"51,984 mi.",Hybrid,White,–,None reported,Yes,44870
+BMW,M6 Base,2015,"18,651 mi.",Gasoline,Red,Black,None reported,Yes,59549
+Chevrolet,Tahoe LT,2021,"71,536 mi.",Gasoline,Black,Jet Black,None reported,Yes,49685
+BMW,X5 xDrive40i,2020,"37,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,50000
+Chevrolet,Monte Carlo SS,2000,"74,000 mi.",Gasoline,Red,–,None reported,Yes,4700
+Lincoln,Navigator Base,2008,"149,000 mi.",Gasoline,Gold,Beige,None reported,Yes,10099
+Tesla,Model Y Performance,2020,"27,500 mi.",,Gray,White,None reported,Yes,44000
+Mercedes-Benz,Maybach S S 600,2016,"108,500 mi.",Gasoline,White,Beige,None reported,Yes,63500
+Toyota,4Runner Venture Special Edition,2021,"28,567 mi.",Gasoline,–,Black/Graphite,None reported,,44775
+Mercedes-Benz,CLA-Class CLA 250,2014,"76,170 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,16500
+Toyota,Land Cruiser Base,2010,"269,885 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,22500
+Chevrolet,Traverse RS,2023,"6,000 mi.",Gasoline,Gray,Black,None reported,Yes,48500
+Land,Rover Range Rover Supercharged,2008,"114,287 mi.",Gasoline,Black,Black,None reported,Yes,9900
+Nissan,Maxima SL,2007,"101,600 mi.",Gasoline,Silver,Black,None reported,Yes,6700
+Honda,Pilot EX-L,2011,"175,000 mi.",Gasoline,Black,Gray,None reported,Yes,9000
+Ford,Focus RS Base,2016,"14,900 mi.",Gasoline,Blue,Black,None reported,Yes,39000
+Chevrolet,Silverado 1500 Base,2000,"97,000 mi.",Gasoline,White,Gray,None reported,Yes,27500
+Chevrolet,Corvette Base,2007,"4,048 mi.",Gasoline,Yellow,Gray,None reported,Yes,38000
+Jaguar,XKR Base,2007,"50,000 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,21900
+Volvo,C70 T5,2006,"61,000 mi.",Gasoline,Blue,Beige,None reported,Yes,10299
+Dodge,Challenger SE,2010,"90,305 mi.",Gasoline,Gray,Black,None reported,Yes,12000
+Toyota,RAV4 SE,2016,"108,130 mi.",Gasoline,Gray,Orange,None reported,Yes,18500
+Genesis,G70 3.3T,2022,"12,000 mi.",Gasoline,Green,Beige,None reported,Yes,41000
+Subaru,Ascent Touring 7-Passenger,2020,"40,971 mi.",Gasoline,Blue,Brown,None reported,Yes,32500
+Mazda,MX-5 Miata Grand Touring,2012,"33,576 mi.",Gasoline,Red,Beige,None reported,Yes,18900
+Bentley,Continental GTC Base,2013,"79,422 mi.",Gasoline,Black,Black,None reported,Yes,64000
+Mercedes-Benz,C-Class C 300 4MATIC,2019,"59,766 mi.",Gasoline,Lunar Blue Metallic,Macchiato,None reported,,26900
+Nissan,Leaf SV PLUS,2023,"7,089 mi.",,Black,Black,At least 1 accident or damage reported,Yes,29895
+Mitsubishi,Eclipse Spyder GT,2007,"136,400 mi.",Gasoline,Red,Gray,At least 1 accident or damage reported,Yes,6750
+Toyota,Highlander Hybrid Limited,2006,"264,893 mi.",Hybrid,Gold,Beige,At least 1 accident or damage reported,Yes,5000
+BMW,M4 Base,2020,"28,000 mi.",Gasoline,White,White,None reported,Yes,59900
+Cadillac,CTS 3.6L Luxury,2015,"54,259 mi.",Gasoline,Majestic Plum Metallic,Light Platinum / Jet Black,None reported,Yes,19425
+GMC,Sierra 1500 SLT,2016,"99,500 mi.",Gasoline,Gray,Black,None reported,Yes,27995
+Mercedes-Benz,GL-Class GL 450 4MATIC,2007,"90,400 mi.",Gasoline,Silver,Beige,None reported,Yes,10199
+Ford,Focus SE,2018,"33,700 mi.",E85 Flex Fuel,Gray,Black,At least 1 accident or damage reported,Yes,12000
+Kia,Stinger GT1,2019,"37,226 mi.",Gasoline,Snow White Pearl,Black,None reported,,34998
+RAM,1500 Limited,2019,"87,768 mi.",Hybrid,Silver,Black,None reported,Yes,44000
+Mercedes-Benz,GLS 450 Base 4MATIC,2017,"106,000 mi.",Gasoline,White,Black,None reported,Yes,25900
+GMC,Acadia SLT-1,2016,"119,000 mi.",Gasoline,Gold,Brown,None reported,Yes,12500
+Porsche,718 Cayman S,2019,"9,500 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,69000
+Chrysler,Crossfire Limited,2005,"24,847 mi.",Gasoline,White,Dark Gray,None reported,Yes,13046
+Lexus,LX 570 Base,2013,"134,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,29995
+BMW,ALPINA B7 xDrive,2013,"135,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,14000
+RAM,1500 Big Horn,2021,"70,968 mi.",Gasoline,Black,Black,None reported,Yes,34000
+Jeep,Grand Cherokee Limited,2018,"91,677 mi.",Gasoline,Granite Crystal Clearcoat Metallic,Black,None reported,,26816
+Ford,Mustang Mach-E GT,2022,"13,856 mi.",,White,Black,None reported,Yes,54000
+Cadillac,DTS Luxury II,2008,"94,155 mi.",Gasoline,White,Beige,None reported,Yes,10500
+Dodge,Ram 2500 ST,2010,"151,544 mi.",Gasoline,Brown,Gray,At least 1 accident or damage reported,Yes,17700
+Toyota,Land Cruiser Base,2000,"209,193 mi.",Gasoline,Black,Beige,None reported,Yes,15900
+Chevrolet,Camaro 1SS,2021,"15,000 mi.",Gasoline,Blue,Gray,None reported,Yes,43500
+Ferrari,GTC4Lusso T,2018,"31,000 mi.",Gasoline,White,Red,None reported,Yes,197499
+BMW,325 i,2003,"142,000 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,4800
+Chevrolet,Camaro ZL1,2023,"2,950 mi.",Gasoline,Red,Gray,None reported,Yes,74500
+Chevrolet,Corvette Stingray w/1LT,2022,"6,200 mi.",Gasoline,Brown,Black,None reported,Yes,99999
+Lexus,IS 350 Base,2017,"77,300 mi.",Gasoline,White,Black,None reported,Yes,30000
+RAM,2500 Tradesman,2021,"34,365 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,48000
+Jeep,Liberty Renegade,2004,"144,770 mi.",Gasoline,Beige,Beige,At least 1 accident or damage reported,Yes,6500
+RAM,1500 SLT,2018,"61,802 mi.",E85 Flex Fuel,Black,Gray,None reported,Yes,32000
+RAM,1500 Longhorn,2019,"76,249 mi.",Gasoline,Diamond Black,Mountain Brown,At least 1 accident or damage reported,,40995
+Land,Rover Range Rover P400 SE SWB,2023,"11,700 mi.",Hybrid,Gray,White,None reported,Yes,133500
+Porsche,Cayman Base,2007,"75,137 mi.",Gasoline,Black,Gray,At least 1 accident or damage reported,Yes,24999
+Mercedes-Benz,AMG GLE 43 Coupe 4MATIC,2018,"52,694 mi.",Gasoline,Gray,Black,None reported,Yes,49999
+Mazda,CX-30 Select,2020,"23,162 mi.",Gasoline,Soul Red Crystal Metallic,Black,None reported,Yes,25495
+Audi,A3 2.0T Premium,2016,"90,360 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,15499
+Chevrolet,Colorado Z85,2005,"155,000 mi.",Gasoline,Blue,Gray,At least 1 accident or damage reported,Yes,7995
+GMC,Sierra 1500 SLT,2021,"12,941 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,51500
+Lincoln,Corsair Reserve,2021,"29,336 mi.",Gasoline,Black,Sandstone,None reported,,36999
+Mercedes-Benz,C-Class C 300 4MATIC,2022,"8,583 mi.",Gasoline,Cirrus Silver Metallic,AMG Black,None reported,,42999
+Lexus,LX 470 Base,1999,"82,000 mi.",Gasoline,White,Beige,None reported,Yes,25000
+Ford,F-150 XLT SuperCab,2010,"232,000 mi.",Gasoline,Blue,Gray,None reported,Yes,3000
+Lexus,ES 350 Base,2016,"51,335 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,25995
+Tesla,Model Y Long Range,2022,"4,665 mi.",,Silver,Black,None reported,,46598
+Hyundai,Genesis Coupe 3.8 Track,2013,"89,000 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,12500
+BMW,M4 Base,2020,"29,140 mi.",Gasoline,Orange,Orange,None reported,Yes,71995
+Cadillac,XTS Luxury,2018,"46,711 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,20850
+Jeep,Grand Cherokee Laredo,2011,"98,658 mi.",Gasoline,White,Gray,None reported,Yes,14995
+INFINITI,G37 S Sport,2010,"116,451 mi.",Gasoline,White,Gray,None reported,Yes,16500
+Jeep,Compass Latitude,2020,"17,500 mi.",Gasoline,Silver,Black,None reported,Yes,25695
+Chevrolet,Suburban 1500 LTZ,2015,"159,000 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,26900
+Toyota,Tundra Grade,2013,"92,700 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,20800
+Alfa,Romeo Giulia Ti,2019,"21,400 mi.",Gasoline,White,Black,None reported,Yes,28500
+Chrysler,200 Limited,2015,"95,271 mi.",E85 Flex Fuel,Black,Black,,,12468
+BMW,750 i,2017,"24,650 mi.",Gasoline,Silver,Black,None reported,Yes,50000
+Kia,Optima Hybrid LX,2013,"103,111 mi.",Hybrid,Silver,Beige,At least 1 accident or damage reported,Yes,9200
+Audi,R8 5.2,2015,"51,000 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,102000
+Land,Rover Range Rover SWB,2020,"29,000 mi.",Hybrid,Black,Black,None reported,Yes,70000
+Porsche,911 Carrera Turbo,2003,"155,000 mi.",Gasoline,Black,Black,None reported,Yes,55000
+Pontiac,G6 GTP,2006,"100,545 mi.",Gasoline,Gray,Black,None reported,Yes,5995
+GMC,Acadia SLE-2,2016,"100,795 mi.",Gasoline,White Frost Tri-Coat,Ebony,At least 1 accident or damage reported,Yes,12995
+Porsche,911 GT3,2018,"5,989 mi.",Gasoline,GT SILVER,BLACK,None reported,,209000
+Ford,F-250 XLT,2014,"59,459 mi.",Diesel,Black,Silver,At least 1 accident or damage reported,Yes,40999
+Mercedes-Benz,CLS-Class CLS 550,2012,"79,000 mi.",Gasoline,Black,Black,None reported,Yes,19999
+Nissan,GT-R Premium,2021,"22,185 mi.",Gasoline,Bayside Blue,Gray,None reported,Yes,131999
+Mazda,Mazda6 i Touring,2016,"119,500 mi.",Gasoline,Silver,Black,None reported,Yes,15000
+Lexus,IS 350 Base,2014,"104,000 mi.",Gasoline,Black,Black,None reported,Yes,21000
+Porsche,Cayenne S,2015,"124,000 mi.",Gasoline,White,Beige,None reported,Yes,25000
+Land,Rover Range Rover P525 Westminster,2021,"22,270 mi.",Gasoline,Gray,Ebony,None reported,,89900
+Mercedes-Benz,GLE 350 Base,2020,"26,293 mi.",Gasoline,designo Diamond White Bright,Macchiato/Magmagrey,None reported,,49998
+Ford,Explorer ST,2022,"10,500 mi.",Gasoline,Black,Black,,,50000
+BMW,X5 M Base,2013,"67,000 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,24500
+Ford,F-150 Raptor,2021,"32,957 mi.",Gasoline,Oxford White,Black,None reported,,77900
+BMW,330 i,2005,"59,300 mi.",Gasoline,Red,Black,None reported,Yes,30900
+RAM,1500 Laramie,2022,"18,645 mi.",Gasoline,Diamond Black,Black,None reported,Yes,49700
+Subaru,Impreza WRX Sti Special Edition,2010,"8,700 mi.",Gasoline,Gray,Black,None reported,Yes,39900
+INFINITI,G35 Base,2003,"106,500 mi.",Gasoline,Red,Beige,None reported,Yes,9500
+INFINITI,QX60 Luxe,2020,"38,400 mi.",Gasoline,Blue,Beige,None reported,Yes,32100
+Subaru,Ascent Touring 7-Passenger,2021,"32,250 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,36000
+BMW,X6 M Base,2018,"54,293 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,49000
+Ford,Transit-350 Base,2018,"235,000 mi.",Gasoline,White,Gray,,,18000
+Jeep,Gladiator Mojave,2022,"24,500 mi.",Gasoline,Blue,Black,None reported,Yes,64000
+INFINITI,QX80 Luxe,2022,"49,860 mi.",Gasoline,Black Obsidian,Graphite,At least 1 accident or damage reported,Yes,47645
+Toyota,Corolla Hybrid LE,2022,"44,459 mi.",Hybrid,Silver,Gray,None reported,Yes,22945
+Toyota,Camry Hybrid XLE,2018,"69,641 mi.",Hybrid,White,Black,At least 1 accident or damage reported,Yes,23995
+Jeep,Gladiator Sport S,2022,"23,000 mi.",Gasoline,Green,Black,None reported,Yes,43000
+Acura,ZDX Base,2012,"106,335 mi.",Gasoline,White,Gray,None reported,Yes,19000
+Mercedes-Benz,CLS-Class CLS500,2006,"28,950 mi.",Gasoline,Blue,Beige,,,16750
+Ford,Expedition Max King Ranch,2021,"37,594 mi.",Gasoline,Black,Mesa,None reported,Yes,62595
+Audi,R8 4.2 quattro Spyder,2011,"35,322 mi.",Gasoline,Phantom Black Pearl Effect / Black Roof,Red,None reported,,94900
+Kia,K5 EX,2021,"11,154 mi.",Gasoline,Glacial White Pearl,Black,None reported,,28998
+Ford,Explorer XLT,2017,"161,000 mi.",Gasoline,Gray,Black,None reported,Yes,17500
+Jaguar,XJ Base,2013,"112,000 mi.",Gasoline,Blue,White,None reported,Yes,8800
+Lexus,GX 470 Base,2006,"152,000 mi.",Gasoline,Blue,Gray,At least 1 accident or damage reported,Yes,13995
+Bentley,Continental GT Base,2009,"43,000 mi.",Gasoline,Black,Black,None reported,Yes,48500
+Ford,Mustang GT Premium,2011,"101,000 mi.",Gasoline,Red,Black,None reported,Yes,18500
+Ford,Maverick XLT,2022,"52,000 mi.",Hybrid,Blue,Gray,None reported,Yes,28000
+Audi,A8 4.0T,2014,"96,238 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,22500
+Kia,Sportage LX,2014,"87,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,8900
+BMW,328 i xDrive,2010,"132,000 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,8500
+Chevrolet,Tahoe LT,2012,"162,731 mi.",E85 Flex Fuel,Brown,Gray,None reported,Yes,14500
+BMW,X5 M Base,2023,"4,348 mi.",Gasoline,Alpine White,Black,None reported,,105900
+BMW,X1 xDrive28i,2020,"18,200 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,29500
+Chevrolet,Silverado 2500 WT,2021,"63,866 mi.",Gasoline,Silver Ice Metallic,Jet Black,None reported,Yes,41885
+Dodge,Challenger SRT Hellcat,2015,"1,800 mi.",Gasoline,Green,Black,None reported,Yes,64990
+Ford,F-150 XLT,2020,"57,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,37500
+Honda,Civic EX,2012,"167,506 mi.",Gasoline,Black,–,None reported,Yes,6500
+INFINITI,FX50 Base,2009,"190,120 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,12500
+Dodge,Ram 1500 Quad Cab,2002,"179,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,6500
+Toyota,Sequoia Limited,2005,"86,000 mi.",Gasoline,Silver,–,None reported,Yes,22500
+INFINITI,QX60 Base,2018,"48,000 mi.",Gasoline,Black,Black,None reported,Yes,27000
+Land,Rover Defender 110 SE,2020,"29,700 mi.",Hybrid,Green,Black,,,68000
+Acura,TLX V6 Advance,2019,"25,779 mi.",Gasoline,Platinum White Pearl,Ebony,At least 1 accident or damage reported,,30999
+Nissan,Frontier SV,2012,"96,600 mi.",Gasoline,Beige,Black,At least 1 accident or damage reported,Yes,17000
+Honda,S2000 Base,2002,"110,500 mi.",Gasoline,Yellow,Red,None reported,Yes,27000
+Lexus,GX 470 Base,2005,"198,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,15500
+BMW,X1 sDrive28i,2022,"43,000 mi.",Gasoline,Gray,Black,None reported,Yes,35750
+Volkswagen,Routan SE,2012,"123,815 mi.",Gasoline,Black,Gray,None reported,Yes,5000
+Toyota,4Runner Limited Nightshade,2019,"48,842 mi.",Gasoline,White,–,At least 1 accident or damage reported,Yes,39857
+Audi,S6 4.0T Prestige,2013,"53,900 mi.",Gasoline,Black,Black,,,27450
+Chrysler,200 Limited,2017,"100,600 mi.",–,Black,Black,None reported,Yes,10000
+Land,Rover Range Rover P400 SE LWB 7 Seat,2023,"4,126 mi.",Hybrid,Black,Beige,,,155000
+Dodge,Durango GT,2022,"24,778 mi.",Gasoline,Octane Red Pearlcoat,Black,At least 1 accident or damage reported,,36599
+BMW,X5 xDrive50i,2015,"72,000 mi.",Gasoline,Black,Brown,At least 1 accident or damage reported,Yes,26500
+Jeep,Gladiator Overland,2020,"9,100 mi.",Gasoline,Red,Black,None reported,Yes,49895
+Mercedes-Benz,Sprinter 4500 High Roof,2019,"16,813 mi.",Diesel,Gray,Black,,,45900
+Volvo,XC90 T6 Momentum,2018,"62,000 mi.",Gasoline,Silver,Black,None reported,Yes,30500
+INFINITI,QX56 Base,2012,"110,000 mi.",Gasoline,White,Beige,None reported,Yes,15600
+Jeep,Gladiator Rubicon,2020,"27,981 mi.",Gasoline,Red,Black,None reported,Yes,47500
+Porsche,Panamera Base,2018,"42,500 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,53999
+Porsche,Panamera 2,2012,"54,000 mi.",Gasoline,White,–,At least 1 accident or damage reported,Yes,26000
+Dodge,Durango GT,2021,"20,386 mi.",Gasoline,Billet Clearcoat Metallic,Black,None reported,,32999
+Ford,F-250 XLT,2019,"92,671 mi.",Diesel,Black,Black,At least 1 accident or damage reported,Yes,50000
+Lexus,GX 460 Premium,2017,"82,975 mi.",Gasoline,White,Beige,None reported,Yes,31000
+Kia,K5 EX,2021,"8,263 mi.",Gasoline,Gray,White,None reported,Yes,29000
+BMW,750 Li,2007,"114,528 mi.",Gasoline,Black,Black,None reported,Yes,9000
+Ford,Transit Connect XL,2020,"119,000 mi.",Gasoline,White,Black,None reported,Yes,18000
+Chevrolet,Monte Carlo Supercharged SS,2004,"148,800 mi.",Gasoline,Red,Black,None reported,Yes,6500
+Mercedes-Benz,AMG GLE 53 AMG GLE 53,2021,"5,595 mi.",Hybrid,designo Diamond White Metallic,Black,None reported,,83598
+Rolls-Royce,Ghost Base,2011,"79,000 mi.",Gasoline,Black,White,At least 1 accident or damage reported,Yes,80300
+Land,Rover Range Rover Evoque SE Premium,2018,"42,125 mi.",Gasoline,White,Black,None reported,Yes,38999
+Mercedes-Benz,AMG GT Base,2018,"28,182 mi.",Gasoline,White,Brown,At least 1 accident or damage reported,Yes,84500
+Pontiac,G8 GT,2009,"81,327 mi.",Gasoline,Black,Black,None reported,Yes,17500
+Mercedes-Benz,AMG GLA 45 Base 4MATIC,2018,"51,700 mi.",Gasoline,White,Black,None reported,Yes,32000
+RAM,1500 Laramie,2022,"15,741 mi.",Gasoline,Flame Red Clearcoat,Black,None reported,,45999
+Toyota,Sienna XLE Limited,2007,"112,630 mi.",Gasoline,Silver,Gray,At least 1 accident or damage reported,Yes,11500
+Honda,Ridgeline Black Edition,2017,"91,600 mi.",Gasoline,Black,Black,None reported,Yes,26000
+Mercedes-Benz,E-Class E 350 4MATIC,2014,"89,563 mi.",Gasoline,Blue,Black,None reported,Yes,18995
+Audi,S6 4.0T,2016,"91,188 mi.",Gasoline,Black,Black,None reported,Yes,29995
+Ford,F-350 Lariat,2015,"162,000 mi.",Diesel,Red,Beige,None reported,Yes,32000
+Ford,E150 XLT,2013,"162,100 mi.",E85 Flex Fuel,Black,Gray,None reported,Yes,12500
+Chevrolet,Traverse RS,2021,"44,373 mi.",Gasoline,Silver,Black,None reported,Yes,36000
+Nissan,Murano SL,2005,"125,500 mi.",Gasoline,Black,Beige,None reported,Yes,3950
+Dodge,Charger SRT Hellcat Widebody,2023,"5,000 mi.",Gasoline,Gray,Black,None reported,Yes,110000
+Tesla,Model 3 Long Range,2020,"25,000 mi.",,Blue,Black,None reported,Yes,49995
+Ford,Transit Connect XL,2018,"66,770 mi.",E85 Flex Fuel,Red,–,,,21500
+Jeep,Gladiator Overland,2021,"7,388 mi.",Gasoline,Firecracker Red Clearcoat,Black,None reported,Yes,43663
+Jeep,Wrangler Unlimited Sport,2016,"85,325 mi.",Gasoline,Black,Black,None reported,Yes,30000
+Jeep,Wrangler Unlimited Rubicon,2013,"181,830 mi.",Gasoline,Black,Black,None reported,Yes,21000
+Buick,Envision Preferred,2019,"32,000 mi.",Gasoline,Black,Beige,None reported,Yes,27000
+BMW,740 i,2016,"57,939 mi.",Gasoline,Gray,Black,None reported,Yes,27500
+Lexus,GX 460 Premium,2020,"22,466 mi.",Gasoline,White,Black,None reported,Yes,45900
+Ford,Fusion Hybrid SE,2019,"64,532 mi.",Hybrid,Silver,Gray,At least 1 accident or damage reported,Yes,19395
+Honda,Pilot EX,2004,"184,000 mi.",Gasoline,Blue,Gray,At least 1 accident or damage reported,Yes,10500
+Lincoln,MKZ Select,2017,"52,284 mi.",Gasoline,Blue,Beige,At least 1 accident or damage reported,Yes,12500
+Nissan,Versa 1.8 S,2011,"109,902 mi.",Gasoline,Blue,Gray,None reported,Yes,4500
+Nissan,Murano SL,2021,"43,875 mi.",Gasoline,Magnetic Black,Graphite,At least 1 accident or damage reported,,29725
+Cadillac,XTS Luxury,2014,"62,950 mi.",Gasoline,Silver,Gray,At least 1 accident or damage reported,Yes,17498
+Mercedes-Benz,AMG GLE AMG GLE 63 S-Model 4MATIC,2016,"35,943 mi.",Gasoline,Black,White,None reported,Yes,51700
+Nissan,Armada SL,2021,"67,800 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,36500
+Toyota,Tacoma PreRunner,2013,"65,000 mi.",Gasoline,Silver,Gray,None reported,Yes,20500
+Genesis,G80 2.5T,2022,"7,396 mi.",Gasoline,Black Forest Green,Black,None reported,,41299
+Volkswagen,Atlas Cross Sport 3.6L V6 SEL Premium,2021,"24,596 mi.",Gasoline,Deep Black Pearl Effect,Titan Black / Quarzit,None reported,,38322
+Ford,F-150 XLT,2017,"94,000 mi.",Gasoline,White,Black,None reported,Yes,26000
+Mercedes-Benz,GLE 350 Base 4MATIC,2017,"57,000 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,29500
+Chevrolet,Camaro 2SS,2018,"8,660 mi.",Gasoline,White,Black,None reported,Yes,45000
+Ford,Fusion Hybrid Base,2012,"158,366 mi.",Hybrid,Gray,Black,At least 1 accident or damage reported,Yes,8250
+Mercedes-Benz,Maybach S S 600,2016,"18,069 mi.",Gasoline,Black,Black,None reported,Yes,79999
+Chevrolet,Express 1500 Cargo,2004,"152,000 mi.",Gasoline,White,Gray,At least 1 accident or damage reported,Yes,7999
+Porsche,Boxster Black Edition,2016,"24,881 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,49999
+Volvo,XC60 T6 Inscription,2019,"58,600 mi.",Gasoline,White,White,At least 1 accident or damage reported,Yes,29000
+Volkswagen,Golf SportWagen TSI SE,2017,"33,850 mi.",Gasoline,Blue,Beige,None reported,Yes,16500
+Lexus,GX 470 Base,2004,"215,000 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,7350
+Ford,Edge SE,2020,"71,200 mi.",Gasoline,White,Beige,None reported,Yes,18900
+Lamborghini,Huracan EVO Base,2020,"6,246 mi.",Gasoline,Nero Noctis,Nero Ade,None reported,Yes,267950
+Aston,Martin DBS Superleggera,2021,"2,165 mi.",Gasoline,Black,Black,None reported,Yes,279950
+Ford,Mustang GT,2018,"53,782 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,29950
+Tesla,Model Y Long Range,2021,"61,308 mi.",,White,White,None reported,Yes,42000
+Mercedes-Benz,GL-Class GL 450,2011,"138,050 mi.",Gasoline,White,Beige,None reported,Yes,16500
+Dodge,Dakota Sport,2002,"150,000 mi.",Gasoline,Black,Gray,At least 1 accident or damage reported,Yes,5500
+Toyota,Camry Solara SLE,2008,"73,000 mi.",Gasoline,Blue,Beige,At least 1 accident or damage reported,Yes,11500
+McLaren,720S Performance,2020,"5,072 mi.",Gasoline,Black,Red,None reported,Yes,279950
+Audi,Q5 S line Premium Plus,2022,"10,071 mi.",Hybrid,Mythos Black Metallic,Black,None reported,,40598
+BMW,M3 Base,2002,"60,255 mi.",Gasoline,Yellow,Black,None reported,Yes,28750
+Mercedes-Benz,AMG C 63 Base,2017,"28,399 mi.",Gasoline,Gray,Black,None reported,Yes,55600
+Porsche,Cayenne Base,2019,"59,338 mi.",Gasoline,Black,Black,None reported,Yes,42499
+Chevrolet,Suburban LT,2018,"75,466 mi.",Gasoline,Gray,Black,None reported,Yes,34500
+Porsche,911 Carrera C2S,2005,"104,000 mi.",Gasoline,Silver,Black,None reported,Yes,44800
+Saturn,Sky Base,2008,"15,020 mi.",Gasoline,Silver,Red,None reported,Yes,18500
+Ford,Explorer XLT,2020,"42,609 mi.",Gasoline,Magnetic Metallic,Ebony,At least 1 accident or damage reported,Yes,32107
+Lexus,RX 350 F Sport,2018,"26,100 mi.",Gasoline,Gray,Red,None reported,Yes,37899
+Chevrolet,Corvette Base,2004,"37,622 mi.",Gasoline,Blue,Beige,None reported,Yes,25500
+Jeep,Wrangler Unlimited Sport,2014,"122,200 mi.",Gasoline,Orange,Black,At least 1 accident or damage reported,Yes,21500
+Toyota,Highlander Base,2001,"231,581 mi.",Gasoline,Beige,Beige,None reported,Yes,4300
+Jeep,Wrangler Unlimited 4xe Sahara,2022,"10,500 mi.",Plug-In Hybrid,Green,Beige,None reported,Yes,49999
+Hyundai,Palisade Calligraphy,2023,"1,500 mi.",Gasoline,Green,Black,None reported,Yes,55000
+BMW,i8 Base,2019,"18,421 mi.",Plug-In Hybrid,Black,Black,,,85000
+Lexus,GX 460 Base,2018,"52,100 mi.",Gasoline,White,Beige,None reported,Yes,38000
+Ford,F-250 Base,1997,"92,800 mi.",Gasoline,White,Gray,None reported,Yes,9000
+Mazda,MX-5 Miata RF Club,2022,"7,250 mi.",Gasoline,Gray,Black,None reported,Yes,35619
+Cadillac,XLR Base,2009,"69,423 mi.",Gasoline,Red,Beige,None reported,Yes,36500
+BMW,330 330i xDrive,2019,"19,473 mi.",Gasoline,Alpine White,Canberra Beige,None reported,,31698
+Cadillac,DTS Base,2010,"49,620 mi.",Gasoline,White,Gray,None reported,Yes,10499
+Ford,Focus SE,2017,"91,000 mi.",E85 Flex Fuel,Gray,Black,None reported,Yes,12500
+Mercedes-Benz,C-Class C 300 4MATIC,2021,"19,000 mi.",Gasoline,Blue,Beige,None reported,Yes,37999
+Volvo,S60 B5 Inscription,2022,"14,280 mi.",Hybrid,Blue,Black,None reported,Yes,36500
+BMW,X5 xDrive35i,2018,"48,000 mi.",Gasoline,Black,Black,None reported,Yes,32000
+Chevrolet,Corvette Stingray w/2LT,2020,"12,500 mi.",Gasoline,Yellow,Black,None reported,Yes,84999
+BMW,M6 Gran Coupe Base,2019,"20,500 mi.",Gasoline,Blue,Black,None reported,Yes,67900
+Nissan,370Z NISMO Tech,2016,"42,600 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,31950
+Chevrolet,Suburban 1500 LS,2004,"171,750 mi.",E85 Flex Fuel,White,Beige,At least 1 accident or damage reported,Yes,12998
+Acura,RSX Type S,2006,"71,400 mi.",Gasoline,Black,Gray,,,14990
+Cadillac,SRX Luxury Collection,2012,"87,500 mi.",E85 Flex Fuel,White,Beige,None reported,Yes,11499
+GMC,Yukon Denali,2019,"36,526 mi.",Gasoline,Red,Black,None reported,Yes,57850
+Ford,Expedition Max Limited,2021,"30,918 mi.",Gasoline,White,Beige,None reported,Yes,51999
+Audi,A3 2.0T Premium,2019,"28,211 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,27500
+BMW,428 Gran Coupe i xDrive,2016,"59,000 mi.",Gasoline,Black,Brown,At least 1 accident or damage reported,Yes,20999
+Land,Rover Discovery S,2003,"121,886 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,6000
+Chevrolet,Silverado 1500 1LT,2017,"89,000 mi.",Gasoline,Gray,Gray,None reported,Yes,29999
+Acura,TSX Base,2005,"151,600 mi.",Gasoline,Black,Black,None reported,Yes,7899
+Mercedes-Benz,AMG C 63 S,2017,"34,500 mi.",Gasoline,Gray,Black,None reported,Yes,64600
+RAM,1500 Laramie,2022,"16,616 mi.",Gasoline,Diamond Black,Black,None reported,,45999
+Toyota,Tundra Platinum,2023,"8,800 mi.",Gasoline,Silver,Black,None reported,Yes,68500
+BMW,Z4 2.5i Roadster,2005,"138,000 mi.",Gasoline,White,Beige,None reported,Yes,9950
+Honda,Accord EX-L 2.0T,2019,"40,069 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,27500
+Porsche,911 Carrera GTS,2022,"1,837 mi.",Gasoline,Aventurine Green Metallic,Agave Green,None reported,,179900
+Maserati,GranTurismo Base,2015,"28,000 mi.",Gasoline,White,Red,None reported,Yes,44999
+GMC,HUMMER EV Edition 1,2023,940 mi.,,White,Black,,,146000
+Aston,Martin DB7 Vantage Volante,2003,"14,900 mi.",Gasoline,White,Beige,,,32850
+Chevrolet,Corvette Base,2005,"143,095 mi.",Gasoline,Red,Black,None reported,Yes,16000
+Cadillac,CTS-V Base,2012,"45,000 mi.",Gasoline,Red,Black,None reported,Yes,41500
+BMW,Z4 sDrive28i,2016,"59,000 mi.",Gasoline,Black,Beige,None reported,Yes,25000
+Audi,Q5 2.0T Premium,2012,"119,000 mi.",Gasoline,Gray,–,None reported,Yes,12000
+Ford,Mustang Bullitt,2019,"48,500 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,44999
+Tesla,Model 3 Standard Range Plus,2019,"42,094 mi.",,White,White,None reported,Yes,32000
+Lotus,Elise Base,2005,"25,250 mi.",Gasoline,Red,Black,,,44000
+Buick,Cascada Base,2016,"103,814 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,14995
+Tesla,Model X Performance,2020,"27,224 mi.",,Black,Black,None reported,,65999
+Hyundai,Palisade SEL,2021,"34,742 mi.",Gasoline,Moonlight Cloud,Gray,At least 1 accident or damage reported,Yes,38005
+Buick,Verano Convenience,2013,"68,325 mi.",E85 Flex Fuel,Silver,Gray,None reported,Yes,11995
+Land,Rover Range Rover Sport 3.0L Supercharged HSE,2017,"95,212 mi.",Gasoline,Brown,Beige,None reported,Yes,31599
+Chevrolet,Silverado 1500 ZR2,2022,"7,455 mi.",Gasoline,Glacier Blue Metallic,Jet Black,None reported,,68990
+Lexus,RC 350 Base,2015,"124,000 mi.",Gasoline,Blue,Blue,None reported,Yes,24000
+BMW,M2 Base,2023,"1,160 mi.",Gasoline,Gray,Black,None reported,Yes,73600
+Ford,F-150 XLT,2021,"43,329 mi.",Gasoline,Carbonized Gray Metallic,Black,None reported,Yes,43642
+Kia,Telluride SX,2022,"26,716 mi.",Gasoline,Dark Moss,Black,None reported,,47541
+Mercedes-Benz,SLK-Class SLK230 Kompressor,2003,"33,272 mi.",Gasoline,Red,Gray,At least 1 accident or damage reported,Yes,11900
+MINI,Countryman Cooper S ALL4,2018,"12,370 mi.",Gasoline,Blue,Black,None reported,Yes,28900
+INFINITI,Q50 Hybrid Premium,2015,"88,977 mi.",Hybrid,Gray,Black,At least 1 accident or damage reported,Yes,19977
+Audi,Q5 2.0T Premium Plus,2019,"50,000 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,27000
+Audi,A6 3.2 quattro,2008,"202,000 mi.",Gasoline,Blue,Gray,At least 1 accident or damage reported,Yes,5700
+Bentley,Arnage R,2003,"55,050 mi.",Gasoline,Gray,Gray,None reported,Yes,34995
+Nissan,Kicks S,2022,"15,577 mi.",Gasoline,Electric Blue Metallic,Charcoal,None reported,,19599
+Audi,Q5 3.0 TDI Premium Plus,2014,"55,564 mi.",Diesel,Black,Black,At least 1 accident or damage reported,Yes,22500
+Ford,Bronco Big Bend Advanced,2023,"12,000 mi.",Gasoline,Black,–,None reported,Yes,54000
+Nissan,Rogue SL,2019,"29,558 mi.",Gasoline,Magnetic Black,Charcoal,None reported,Yes,25884
+Land,Rover Range Rover Sport Supercharged HSE,2016,"49,799 mi.",Gasoline,Brown,Brown,None reported,Yes,37500
+Jeep,Grand Cherokee Limited,2022,"12,050 mi.",Gasoline,Bright White Clearcoat,Global Black,None reported,,41599
+GMC,Yukon XL AT4,2023,"9,980 mi.",Gasoline,Black,Black,None reported,Yes,82000
+BMW,i8 Base,2019,"41,500 mi.",Plug-In Hybrid,White,Black,None reported,Yes,86000
+BMW,X6 M Base,2023,"7,000 mi.",Gasoline,Gray,Gray,None reported,Yes,144900
+GMC,Yukon SLT,2015,"94,500 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,30000
+BMW,528 i xDrive,2016,"134,000 mi.",Gasoline,Brown,Brown,At least 1 accident or damage reported,Yes,13500
+BMW,440 Gran Coupe 440i xDrive,2020,"25,990 mi.",Gasoline,White,Beige,None reported,,38598
+Jeep,Grand Cherokee Limited,2017,"80,150 mi.",Gasoline,Blue,Black,At least 1 accident or damage reported,Yes,22500
+Jeep,Liberty Limited,2010,"107,000 mi.",Gasoline,Gray,Gray,None reported,Yes,5900
+Jeep,Liberty Sport,2008,"141,485 mi.",Gasoline,Black,Gray,At least 1 accident or damage reported,Yes,6500
+Audi,S4 3.0T Premium,2019,"12,000 mi.",Gasoline,Black,Black,None reported,Yes,48000
+Toyota,Sequoia SR5,2007,"136,000 mi.",Gasoline,Black,Beige,None reported,Yes,12500
+Mazda,CX-5 Grand Touring,2021,"61,117 mi.",Gasoline,Sonic Silver Metallic,Black,None reported,Yes,26485
+Dodge,Challenger R/T Scat Pack,2019,"43,000 mi.",–,Green,Black,None reported,Yes,50000
+Jeep,Grand Cherokee L Laredo,2022,"22,109 mi.",Gasoline,Bright White Clearcoat,Global Black,,,43389
+Scion,tC Base,2013,"177,600 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,7100
+Audi,TT Roadster quattro,2002,"69,300 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,9995
+Maserati,GranTurismo Base,2013,"34,920 mi.",Gasoline,Gray,Brown,None reported,Yes,38900
+Dodge,Ram 2500 Laramie Quad Cab,2006,"218,000 mi.",Gasoline,Red,Gray,None reported,Yes,12990
+Lexus,RX 350 F Sport,2023,"5,483 mi.",Gasoline,Ultra White,Black,None reported,,59950
+Chevrolet,Silverado 1500 LT Trail Boss,2021,"48,641 mi.",Gasoline,Silver Ice Metallic,Jet Black,None reported,,43666
+Toyota,4Runner Trail,2011,"157,000 mi.",Gasoline,Black,Beige,None reported,Yes,23500
+Mercedes-Benz,AMG E 63 S 4MATIC,2019,"12,985 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,96000
+Mercedes-Benz,E-Class E 350,2012,"95,816 mi.",Gasoline,White,Beige,None reported,Yes,12000
+Ford,Fusion Hybrid Titanium,2014,"112,180 mi.",Hybrid,White,Charcoal Black,None reported,,12599
+Nissan,370Z Base,2013,"106,700 mi.",Gasoline,Red,Black,None reported,Yes,17500
+Ford,Explorer sport,2019,"90,067 mi.",Gasoline,Black,Ebony Black,None reported,,28590
+Chevrolet,Silverado 1500 LT,2017,"58,816 mi.",Gasoline,Black,Jet Black,None reported,,36590
+BMW,X7 xDrive40i,2023,"2,437 mi.",Hybrid,Gray,Black,None reported,Yes,78350
+RAM,1500 Big Horn,2022,"14,920 mi.",Gasoline,Diamond Black,Black,None reported,Yes,41741
+Ford,F-250 King Ranch,2020,"36,500 mi.",Diesel,Gray,Brown,None reported,Yes,69900
+BMW,640 Gran Coupe i,2014,"39,886 mi.",Gasoline,Black,Red,At least 1 accident or damage reported,Yes,26000
+Lincoln,Corsair Grand Touring,2021,"1,850 mi.",Plug-In Hybrid,Silver,Beige,None reported,Yes,49000
+BMW,M8 Competition,2022,"5,018 mi.",Gasoline,–,Sakhir Orange/Black,None reported,,114998
+Lexus,RC 350 Base,2016,"77,856 mi.",Gasoline,Atomic Silver,Black,None reported,Yes,30919
+Jeep,Wrangler 80th Anniversary,2021,"27,000 mi.",Hybrid,Red,Black,None reported,Yes,37500
+Lucid,Air Grand Touring,2022,"3,552 mi.",,Red,Beige,None reported,Yes,119999
+Mercedes-Benz,C-Class C 300 4MATIC,2018,"41,515 mi.",Gasoline,Black,Black,None reported,Yes,28251
+Mercedes-Benz,GLC 300 GLC 300,2022,"1,408 mi.",Gasoline,Lunar Blue Metallic,–,None reported,,46798
+Chevrolet,Colorado Z71,2019,"25,462 mi.",Gasoline,Shadow Gray Metallic,Jet Black,None reported,,36139
+Mercedes-Benz,GLC 300 GLC 300,2022,"11,875 mi.",Gasoline,Black,Black,None reported,,41598
+BMW,X6 M Base,2021,"18,000 mi.",Gasoline,Black,Black,None reported,Yes,94000
+Genesis,GV70 3.5T Sport,2022,"10,200 mi.",Gasoline,White,Black,None reported,Yes,50500
+Mercedes-Benz,C-Class C 300 4MATIC Luxury,2011,"95,500 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,15990
+Toyota,Tundra SR5,2015,"99,000 mi.",Gasoline,Gray,Gray,None reported,Yes,27000
+RAM,1500 Classic SLT,2021,"32,092 mi.",Gasoline,Patriot Blue Pearlcoat,Black,None reported,Yes,35113
+Audi,A4 2.0T Premium,2014,"90,236 mi.",E85 Flex Fuel,Gray,Black,None reported,Yes,9999
+BMW,340 i,2016,"117,660 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,19500
+Porsche,Panamera GTS,2016,"42,526 mi.",Gasoline,Blue,Black,None reported,Yes,66200
+Maybach,Type 57 Base,2004,"34,254 mi.",Gasoline,Brown,–,None reported,Yes,64250
+Audi,A3 2.0T Tech Premium,2018,"39,600 mi.",Gasoline,White,Black,None reported,Yes,26999
+Ford,Fusion SE,2016,"110,450 mi.",Gasoline,Silver,Brown,None reported,Yes,11000
+GMC,Yukon Denali,2016,"107,750 mi.",Gasoline,Black,Black,None reported,Yes,35500
+Dodge,Ram 2500 Quad Cab,2001,"171,079 mi.",Diesel,Silver,Gray,None reported,Yes,27500
+INFINITI,Q60 3.0t Red Sport 400,2018,"38,000 mi.",Gasoline,Red,White,None reported,Yes,32000
+Subaru,Forester Base,2020,"32,744 mi.",Gasoline,Black,Gray,None reported,Yes,24000
+Nissan,Armada LE,2005,"152,270 mi.",Gasoline,Green,Beige,At least 1 accident or damage reported,Yes,6900
+Jaguar,F-TYPE R,2018,"35,250 mi.",Gasoline,Green,Black,None reported,Yes,68750
+Porsche,Macan S,2016,"46,200 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,41500
+Chevrolet,Cruze LT,2012,"194,000 mi.",Gasoline,Gray,White,At least 1 accident or damage reported,Yes,4900
+Cadillac,XTS Luxury,2017,"69,289 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,20997
+BMW,M3 Base,2023,"4,106 mi.",Gasoline,Isle of Man Green Metallic,Kyalami Orange,None reported,Yes,84645
+Audi,Q7 45 Premium Plus,2021,"68,000 mi.",Gasoline,Blue,Black,None reported,Yes,36499
+Ford,Explorer Limited,2022,"17,500 mi.",Hybrid,White,Black,None reported,Yes,46000
+Acura,TLX A-Spec,2021,"16,878 mi.",Gasoline,Red,Ebony,None reported,Yes,38781
+Chevrolet,Express 2500 Work Van,2017,"76,000 mi.",Gasoline,Silver,–,None reported,Yes,41400
+Mercedes-Benz,CLK-Class CLK 350,2008,"73,000 mi.",Gasoline,Black,Black,None reported,Yes,8400
+Mercedes-Benz,E-Class E 350,2014,"35,000 mi.",Gasoline,Red,Beige,None reported,Yes,29998
+Toyota,Land Cruiser Base,2016,"91,000 mi.",Gasoline,Black,Brown,None reported,Yes,68500
+Chevrolet,Camaro 2LT,2011,"126,700 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,14000
+BMW,328 i xDrive,2013,"96,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,13500
+Ford,F-250 Lariat,2019,"35,597 mi.",E85 Flex Fuel,Black,Black,None reported,,47756
+Lexus,LC 500 Base,2021,915 mi.,Gasoline,Blue,White,None reported,Yes,159000
+Nissan,Maxima SV,2022,"36,466 mi.",Gasoline,Brilliant Silver Metallic,Charcoal,None reported,,24980
+Jeep,Gladiator Rubicon,2022,"27,300 mi.",Gasoline,Green,Black,None reported,Yes,47500
+Ford,Expedition EL XLT,2014,"85,149 mi.",Gasoline,Oxford White,Camel Leather,None reported,,23598
+MINI,Hardtop Cooper S,2016,"41,680 mi.",Gasoline,Silver,Black,None reported,Yes,17495
+MINI,Countryman Cooper S ALL4,2016,"91,700 mi.",Gasoline,White,Black,None reported,Yes,13999
+Honda,Odyssey EX-L,2022,"18,385 mi.",Gasoline,Red,Beige,None reported,Yes,37950
+Toyota,Avalon Hybrid XLE Premium,2015,"161,000 mi.",Hybrid,Blue,Gray,None reported,Yes,11500
+Subaru,Impreza WRX Sti,2005,"94,000 mi.",Gasoline,Black,Blue,None reported,Yes,19500
+MINI,Hardtop Cooper S,2022,"23,777 mi.",Gasoline,Gray,Black,None reported,Yes,30000
+Cadillac,CTS-V Base,2006,"123,000 mi.",Gasoline,Black,Black,None reported,Yes,15000
+Porsche,911 Carrera,2016,"22,500 mi.",Gasoline,Gray,Beige,None reported,Yes,78000
+RAM,2500 Laramie,2018,"98,650 mi.",Diesel,Black,Black,None reported,Yes,56750
+Pontiac,Solstice GXP,2009,"122,348 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,10000
+Cadillac,Escalade ESV Sport,2021,"4,283 mi.",Gasoline,Black,Brandy,None reported,Yes,479995
+Cadillac,Escalade Sport Platinum,2021,"15,689 mi.",Diesel,Infrared Tintcoat,Jet Black,None reported,,97952
+Hyundai,Sonata GLS,2013,"136,991 mi.",Gasoline,Gray,Gray,None reported,Yes,11000
+Kia,Optima S,2018,"74,000 mi.",Gasoline,White,Black,None reported,Yes,15000
+Ford,F-150 Lariat,2018,"65,441 mi.",Gasoline,Gray,Black,None reported,Yes,38000
+Porsche,Cayenne Turbo S,2014,"156,193 mi.",Gasoline,Silver,Black,None reported,Yes,36000
+Land,Rover Range Rover Velar P250 S R-Dynamic,2020,"30,500 mi.",Gasoline,Silver,Beige,None reported,Yes,44000
+Nissan,Altima 2.5 SL,2012,"91,545 mi.",Gasoline,Silver,Black,None reported,Yes,8999
+Mercedes-Benz,SLK-Class SLK320,2001,"59,500 mi.",Gasoline,Blue,Beige,None reported,Yes,6500
+Porsche,911 GT3,2023,265 mi.,Gasoline,Black,Gray,None reported,Yes,279950
+Aston,Martin Vantage Base,2022,"1,023 mi.",Gasoline,Blue,Brown,None reported,Yes,156900
+Chrysler,200 C,2015,"170,000 mi.",E85 Flex Fuel,Silver,Black,At least 1 accident or damage reported,Yes,5995
+Audi,Q5 S line Premium Plus,2023,"5,682 mi.",Hybrid,Chronos Gray,Gray,None reported,,48698
+Genesis,G90 3.3T Premium,2021,"9,950 mi.",Gasoline,Silver,Blue,None reported,Yes,53950
+Lexus,LC 500 Base,2018,"37,000 mi.",Gasoline,Black,Red,None reported,Yes,63997
+Nissan,370Z Touring,2009,"37,500 mi.",Gasoline,Silver,Orange,None reported,Yes,21500
+Toyota,Land Cruiser Base,1994,"178,416 mi.",–,Green,Beige,None reported,Yes,9000
+Tesla,Model Y Performance,2022,"25,250 mi.",,White,White,None reported,Yes,47800
+Hyundai,Genesis Coupe 3.8 Grand Touring,2013,"60,000 mi.",Gasoline,White,–,None reported,Yes,16500
+Chevrolet,Traverse Premier,2023,"11,806 mi.",Gasoline,White,Black,None reported,Yes,47000
+Ford,F-150 Raptor,2020,"33,000 mi.",Gasoline,Blue,Black,None reported,Yes,62999
+Porsche,Panamera Base,2018,"61,000 mi.",Gasoline,Gray,Gray,None reported,Yes,57500
+Porsche,Cayman GTS,2015,"11,500 mi.",Gasoline,Silver,–,None reported,Yes,72000
+Acura,RDX Advance Package,2021,"29,000 mi.",Gasoline,Black,Black,None reported,Yes,39650
+Toyota,Tundra Limited,2020,"44,101 mi.",Gasoline,Gray,Black,None reported,Yes,45423
+Ford,Thunderbird Deluxe,2004,"79,635 mi.",Gasoline,Gray,Black,None reported,Yes,13500
+BMW,750 Li xDrive,2012,"103,000 mi.",Gasoline,Black,Black,None reported,Yes,16000
+Chevrolet,Camaro 1SS,2017,"50,850 mi.",Gasoline,Blue,Black,None reported,Yes,37000
+Toyota,Tacoma SR,2020,"27,363 mi.",Gasoline,Gray,Gray,None reported,Yes,35000
+Volvo,XC90 T6 Momentum,2018,"81,200 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,28825
+Chrysler,Pacifica Hybrid Touring L,2022,"61,494 mi.",Hybrid,Bright White Clearcoat,Black,None reported,,35850
+Lexus,RX 350 F Sport,2017,"53,649 mi.",Gasoline,Black,Red,None reported,Yes,33000
+Mercedes-Benz,AMG C 63 S,2021,"13,650 mi.",Gasoline,Blue,Black,None reported,Yes,75000
+BMW,X7 xDrive40i,2020,"46,000 mi.",Gasoline,Black,Black,None reported,Yes,54999
+Toyota,bZ4X Limited,2023,"6,548 mi.",,Wind Chill Pearl,Black,None reported,,41999
+Buick,Enclave 1XL,2011,"170,000 mi.",Gasoline,Gold,Beige,At least 1 accident or damage reported,Yes,4000
+Cadillac,LYRIQ Luxury,2023,"1,090 mi.",,Gray,Silver,None reported,Yes,68750
+Jeep,Compass Trailhawk,2018,"31,000 mi.",Gasoline,Gray,Black,None reported,Yes,22000
+RAM,2500 Tradesman,2018,"63,750 mi.",Gasoline,Gray,Gray,None reported,Yes,36000
+RAM,1500 Laramie,2022,"13,464 mi.",Gasoline,Diamond Black,Black,None reported,,46999
+Audi,R8 5.2 V10,2018,"8,940 mi.",Gasoline,Tango Red Metallic,Black,None reported,,144900
+Chrysler,Crossfire Limited,2005,"116,320 mi.",Gasoline,Gray,Red,At least 1 accident or damage reported,Yes,6000
+Ford,Transit-350 Base,2019,"94,650 mi.",Gasoline,White,–,None reported,Yes,37000
+Jaguar,XJ8 L,2006,"78,049 mi.",Gasoline,White,Beige,None reported,Yes,13980
+Cadillac,XTS Luxury,2019,"54,002 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,22500
+Volvo,XC90 Hybrid T8 Inscription,2020,"44,487 mi.",Plug-In Hybrid,Blue,Brown,None reported,Yes,65000
+Genesis,GV70 2.5T,2022,"20,319 mi.",Gasoline,White,Black,None reported,Yes,44249
+Lexus,RX 330 Base,2004,"151,896 mi.",Gasoline,Silver,Gray,None reported,Yes,7900
+Nissan,Titan SV,2023,"6,200 mi.",Gasoline,Black,Gray,None reported,Yes,48000
+Ford,F-250 XL,2021,"77,699 mi.",Diesel,White,Medium Earth Gray,,,49883
+Audi,A8 L 55,2019,"23,350 mi.",Hybrid,Black,Brown,None reported,Yes,48000
+BMW,M3 Base,2011,"72,277 mi.",Gasoline,Gray,Red,None reported,Yes,34950
+Porsche,Boxster Base,2013,"40,800 mi.",Gasoline,Brown,Beige,None reported,Yes,35500
+Cadillac,Escalade Platinum,2019,"92,000 mi.",Gasoline,Black,Black,None reported,Yes,51900
+Audi,A6 3.0T Prestige,2015,"108,000 mi.",Gasoline,Black,Brown,None reported,Yes,19998
+Audi,S6 4.0T,2015,"74,000 mi.",Gasoline,Blue,Gray,None reported,Yes,29950
+Dodge,Durango GT,2020,"49,000 mi.",Gasoline,White,Black,None reported,Yes,40000
+Ford,Excursion Limited,2001,"239,000 mi.",Gasoline,White,–,None reported,Yes,8000
+Volkswagen,Jetta GLX VR6,2002,"121,800 mi.",Gasoline,Black,Black,None reported,Yes,4300
+Volkswagen,Golf GTI 2.0T Autobahn,2022,"6,400 mi.",Gasoline,Green,Black,None reported,Yes,41500
+Mazda,Mazda3 Grand Touring,2018,"15,175 mi.",Gasoline,Snowflake White Pearl Metallic,Parchment,At least 1 accident or damage reported,,19212
+Ford,Mustang V6,2013,"147,191 mi.",Gasoline,Blue,Black,At least 1 accident or damage reported,Yes,12990
+BMW,X5 xDrive40i,2019,"50,000 mi.",Gasoline,Blue,Gold,None reported,Yes,43000
+BMW,M850 i xDrive,2019,"9,949 mi.",Gasoline,Blue,Black,None reported,,75798
+Audi,RS Q8 4.0T,2020,"41,856 mi.",Gasoline,Gray,Black,None reported,Yes,91500
+Audi,S4 3.0T Premium Plus,2013,"91,877 mi.",Gasoline,Black,Red,At least 1 accident or damage reported,Yes,24000
+BMW,M3 Base,2015,"74,000 mi.",Gasoline,Gray,Black,None reported,Yes,40000
+Chevrolet,Suburban RST,2022,"21,400 mi.",Diesel,Gray,Black,None reported,Yes,69000
+Toyota,Prius v Three,2016,"86,300 mi.",Hybrid,Gray,Black,At least 1 accident or damage reported,Yes,18000
+Dodge,Ram 2500 SLT Mega Cab,2007,"97,724 mi.",Diesel,Red,Gray,None reported,Yes,19998
+Jeep,Gladiator Overland,2021,"4,100 mi.",Gasoline,Black,Black,None reported,Yes,55000
+Lexus,LS 460 Base,2008,"100,868 mi.",Gasoline,Black,Beige,None reported,Yes,15397
+Ford,Expedition XLT,2007,"123,921 mi.",Gasoline,White,Beige,None reported,Yes,6900
+RAM,ProMaster 2500 High Roof,2018,"10,339 mi.",Gasoline,White,Gray,None reported,Yes,36990
+Land,Rover Defender V8,2022,"3,000 mi.",Gasoline,Black,Black,None reported,Yes,96500
+RAM,1500 Tradesman/Express,2017,"26,269 mi.",E85 Flex Fuel,Bright White Clearcoat,Black,At least 1 accident or damage reported,,25307
+Toyota,Tacoma Double Cab,2007,"24,985 mi.",Gasoline,Silver,Silver,,,33580
+FIAT,500X Trekking Plus,2016,"48,500 mi.",Gasoline,Yellow,Brown,None reported,Yes,15999
+BMW,M235 i,2014,"125,450 mi.",Gasoline,Blue,Black,None reported,Yes,17200
+GMC,Terrain SLE,2020,"26,470 mi.",Gasoline,Summit White,Jet Black,None reported,Yes,29900
+BMW,X5 PHEV xDrive45e,2023,"15,736 mi.",Plug-In Hybrid,Blue,Brown,None reported,Yes,67900
+Dodge,Dart SE,2016,"76,857 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,8100
+Mercedes-Benz,CLA-Class CLA 250,2015,"76,753 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,15999
+Ford,Expedition Platinum,2019,"51,300 mi.",Gasoline,White,Platinum,None reported,Yes,48295
+Chevrolet,Silverado 1500 Z71 Extended Cab,2004,"185,000 mi.",Gasoline,Red,Gray,At least 1 accident or damage reported,Yes,10500
+BMW,335 i,2008,"98,000 mi.",Gasoline,Black,Brown,None reported,Yes,13998
+Porsche,Macan Base,2017,"40,600 mi.",Gasoline,Gray,Black,None reported,Yes,32000
+BMW,X3 xDrive30i,2021,"2,492 mi.",Gasoline,Phytonic Blue Metallic,Canberra Beige/Black,None reported,,41598
+Nissan,NV200 SV,2017,"16,700 mi.",Gasoline,White,Black,None reported,Yes,26500
+Cadillac,Escalade ESV Platinum,2017,"93,971 mi.",Gasoline,White,Beige,None reported,Yes,47000
+Dodge,Challenger GT,2021,"40,000 mi.",Gasoline,Black,Black,None reported,Yes,32500
+Mercedes-Benz,S-Class S 63 AMG,2015,"40,900 mi.",Gasoline,White,–,None reported,Yes,59750
+INFINITI,QX60 Base,2014,"95,400 mi.",Gasoline,White,Beige,,,14195
+BMW,750 i xDrive,2019,"28,744 mi.",Gasoline,Black,Black,None reported,,50998
+Porsche,Cayman S,2006,"31,075 mi.",Gasoline,Black,Black / Stone Grey,None reported,Yes,36250
+Chevrolet,Corvette Stingray w/1LT,2023,"4,000 mi.",Gasoline,Black,Red,At least 1 accident or damage reported,Yes,73900
+Jeep,Grand Cherokee Limited,2015,"157,000 mi.",E85 Flex Fuel,White,Black,None reported,Yes,17000
+MINI,Cooper S Base,2006,"95,000 mi.",Gasoline,Gray,–,None reported,Yes,12500
+Cadillac,CTS Base,2005,"94,100 mi.",Gasoline,White,Beige,None reported,Yes,6099
+Chevrolet,Camaro 2LT,2017,"24,000 mi.",Gasoline,Yellow,Black,None reported,Yes,32000
+Lamborghini,Murcielago Base,2006,"10,000 mi.",Gasoline,Red,Black,None reported,Yes,259000
+Tesla,Model 3 Long Range,2022,"22,457 mi.",,Midnight Silver Metallic,Black,None reported,,40036
+INFINITI,QX70 Base,2015,"87,009 mi.",Gasoline,Gray,Black,None reported,Yes,17800
+Hyundai,Santa Fe SE,2022,"13,610 mi.",Gasoline,Stormy Sea,Black,None reported,,27450
+Aston,Martin Vantage GT Base,2015,"21,100 mi.",Gasoline,Black,Black,None reported,Yes,80000
+Mercedes-Benz,E-Class E 400 4MATIC,2018,"22,558 mi.",Gasoline,Black,Black,None reported,Yes,47645
+Audi,RS 7 4.0T Prestige,2016,"31,500 mi.",Gasoline,Gray,Black,None reported,Yes,67000
+Cadillac,SRX Performance Collection,2011,"124,542 mi.",Gasoline,Gray,Beige,None reported,Yes,8450
+Hyundai,Tucson Hybrid SEL Convenience,2023,"3,402 mi.",Hybrid,White,Black,None reported,Yes,44000
+Volkswagen,Eos 2.0T,2007,"59,700 mi.",Gasoline,Blue,White,None reported,Yes,10000
+RAM,1500 Rebel,2020,"63,875 mi.",Hybrid,Gray,Black,At least 1 accident or damage reported,Yes,41900
+Mercedes-Benz,GL-Class GL 550 4MATIC,2016,"46,102 mi.",Gasoline,Black,Beige,None reported,Yes,35300
+Mitsubishi,Eclipse GT,2003,"146,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,4200
+Tesla,Model S 85,2014,"96,800 mi.",,Blue,Black,None reported,Yes,28450
+Tesla,Model Y Long Range,2023,"10,000 mi.",,Blue,Black,None reported,Yes,48000
+Volvo,XC60 Recharge Plug-In Hybrid T8 Inscription,2022,"19,352 mi.",Plug-In Hybrid,Blue,Beige,None reported,Yes,54599
+Audi,Q5 S line Premium Plus,2023,"4,648 mi.",Hybrid,Mythos Black,Black,None reported,,47598
+BMW,640 i,2016,"40,080 mi.",Gasoline,Black,Black,None reported,Yes,28499
+Porsche,Panamera Turbo,2010,"63,000 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,38500
+Tesla,Model S 100D,2017,"38,957 mi.",,Silver,Beige,None reported,Yes,46750
+Mazda,MazdaSpeed Miata MX-5 Base,2004,"33,362 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,17599
+Jaguar,F-PACE 35t Premium,2017,"58,060 mi.",Gasoline,Blue,Beige,At least 1 accident or damage reported,Yes,26000
+RAM,1500 Rebel,2021,"32,000 mi.",Hybrid,White,Black,None reported,Yes,50927
+Jeep,Wrangler Sport,2010,"149,460 mi.",Gasoline,Black,Black,None reported,Yes,10700
+Chevrolet,Express 3500 LT,2016,"120,000 mi.",Diesel,White,Gray,None reported,Yes,19500
+Hummer,H3 Base,2007,"137,333 mi.",Gasoline,Blue,Black,At least 1 accident or damage reported,Yes,10000
+Mercedes-Benz,AMG C 43 AMG C 43 4MATIC,2019,"32,500 mi.",Gasoline,Black,Black,None reported,Yes,43500
+Tesla,Model Y Long Range,2023,"5,844 mi.",,White,Black,None reported,Yes,52000
+Audi,A7 Premium,2012,"54,000 mi.",Gasoline,Black,Brown,At least 1 accident or damage reported,Yes,36880
+Ford,Mustang Boss 302,2012,"1,295 mi.",Gasoline,Silver,Black,None reported,Yes,49990
+RAM,3500 Tradesman,2021,"57,000 mi.",Diesel,Blue,Gray,None reported,Yes,52000
+Lexus,IS 250 Base,2011,"107,818 mi.",Gasoline,Gray,Beige,At least 1 accident or damage reported,Yes,11400
+Toyota,Supra 3.0 Premium,2022,"24,850 mi.",Gasoline,Black,Black,None reported,Yes,53568
+Tesla,Model Y Long Range,2022,"9,411 mi.",,Silver,Black,None reported,,47998
+BMW,X5 sDrive35i,2017,"39,250 mi.",Gasoline,Black,Beige,None reported,Yes,28900
+Audi,A8 L 3.0T,2016,"55,000 mi.",Gasoline,White,Brown,None reported,Yes,28000
+Mercedes-Benz,SL-Class SL 550,2014,"127,500 mi.",Gasoline,White,White,None reported,Yes,29000
+Porsche,911 Carrera,2020,"23,278 mi.",Gasoline,Blue,–,None reported,,114998
+Bentley,Bentayga S,2023,"2,600 mi.",Gasoline,Beluga Black,Hotspur,None reported,Yes,239995
+Hummer,H2 Base,2005,"110,900 mi.",Gasoline,Gray,Black,None reported,Yes,19500
+Chevrolet,Camaro 2SS,2010,"68,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,19500
+Kia,K5 GT-Line,2022,"22,101 mi.",Gasoline,Glacial White Pearl,Black,At least 1 accident or damage reported,Yes,29430
+Maserati,Levante GTS,2021,"19,513 mi.",Gasoline,Black,Red / Black,At least 1 accident or damage reported,Yes,84645
+Mercedes-Benz,C-Class C 63 AMG,2014,"42,000 mi.",Gasoline,Gray,Black,None reported,Yes,45000
+Mazda,RX-8 Grand Touring,2008,"81,219 mi.",Gasoline,Red,Black,None reported,Yes,8500
+Acura,MDX 3.7L Advance,2013,"20,750 mi.",Gasoline,Black,Black,None reported,Yes,33000
+Hyundai,Elantra SE,2018,"32,697 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,15900
+Tesla,Model 3 Base,2022,"12,080 mi.",,Black,Black,None reported,Yes,36750
+Genesis,G80 3.3T Sport,2019,"57,500 mi.",Gasoline,Red,Black,None reported,Yes,32990
+Mercedes-Benz,CLK-Class 550,2007,"138,000 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,10000
+BMW,750 i,2009,"74,600 mi.",Gasoline,White,Brown,None reported,Yes,15000
+Lexus,LS 460 L,2014,"106,731 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,30000
+Nissan,Pickup Truck XE,1994,"89,144 mi.",–,Red,Gray,None reported,Yes,5899
+Chevrolet,Corvette Stingray w/2LT,2020,"1,800 mi.",Gasoline,Blue,Black,None reported,Yes,76000
+Hyundai,Sonata Hybrid Base,2012,"154,000 mi.",Hybrid,Green,Gray,At least 1 accident or damage reported,Yes,8500
+Toyota,Sequoia Platinum,2023,325 mi.,Hybrid,Blue,Gray,None reported,Yes,84997
+BMW,M4 Base,2020,"22,655 mi.",Gasoline,Silver,Black,None reported,Yes,63999
+Ford,Excursion Limited,2003,"67,550 mi.",Diesel,Gold,Beige,None reported,Yes,30000
+Bentley,Continental GT Speed,2009,"57,800 mi.",Gasoline,Blue,Beige,,,59400
+Porsche,911 Carrera,2020,"11,256 mi.",Gasoline,Red,Black,None reported,Yes,124900
+Dodge,Avenger SE,2014,"124,705 mi.",E85 Flex Fuel,Black,Black,None reported,Yes,6499
+Jeep,Wrangler Sahara,2008,"140,000 mi.",Gasoline,Silver,–,At least 1 accident or damage reported,Yes,9000
+Lincoln,MKC Select,2019,"49,814 mi.",Gasoline,Ruby Red Metallic Tinted Clearcoat,Cappuccino,None reported,,26545
+Maserati,Quattroporte S Q4 GranLusso,2018,"57,500 mi.",Gasoline,White,Brown,None reported,Yes,41900
+BMW,X5 3.0si,2007,"99,700 mi.",Gasoline,Black,Black,None reported,Yes,8500
+Lexus,LS 430 Base,2006,"170,000 mi.",Gasoline,Silver,Gray,None reported,Yes,7500
+Audi,Q5 2.0T Premium Plus,2019,"24,500 mi.",Gasoline,Black,–,None reported,Yes,31000
+Land,Rover Discovery Sport SE R-Dynamic,2020,"21,240 mi.",Gasoline,White,Black,None reported,,37998
+Chevrolet,Corvette Stingray w/3LT,2023,"9,000 mi.",Gasoline,Blue,Black,None reported,Yes,92000
+Rivian,R1S Adventure Package,2023,"2,800 mi.",,White,Green,None reported,Yes,92000
+Dodge,Magnum Base,2006,"133,255 mi.",Gasoline,Silver,Gray,None reported,Yes,4000
+Hyundai,Genesis Coupe 3.8 Base,2016,"45,303 mi.",Gasoline,White,Black,None reported,Yes,20999
+Audi,S5 4.2 Premium Plus,2011,"156,875 mi.",Gasoline,Black,Red,At least 1 accident or damage reported,Yes,9900
+Acura,TLX V6 Advance,2016,"128,000 mi.",Gasoline,Gray,Black,None reported,Yes,19500
+Mercedes-Benz,CLA-Class CLA 250,2016,"120,000 mi.",Gasoline,Black,Black,None reported,Yes,19800
+Toyota,86 860 Special Edition,2017,"87,500 mi.",Gasoline,Silver,Black,None reported,Yes,20000
+Chevrolet,Avalanche 1500 LS,2005,"97,146 mi.",E85 Flex Fuel,Black,Gray,At least 1 accident or damage reported,Yes,7999
+BMW,Z4 2.5i,2004,"94,500 mi.",Gasoline,Gray,Black,None reported,Yes,9000
+BMW,650 i,2006,"122,141 mi.",Gasoline,Silver,Black,None reported,Yes,10500
+GMC,Terrain SLE,2022,"27,352 mi.",Gasoline,Summit White,Jet Black,None reported,,27785
+BMW,323 Ci,2000,"177,700 mi.",Gasoline,Silver,Black,None reported,Yes,2500
+Hyundai,Equus Signature,2013,"72,000 mi.",Gasoline,Silver,Black,None reported,Yes,17500
+Ford,Explorer Limited,2020,"82,146 mi.",Gasoline,Gray,Ebony,None reported,Yes,30825
+GMC,Yukon XL SLT,2023,"28,500 mi.",Gasoline,Black,Black,None reported,Yes,67800
+Land,Rover Range Rover Sport HSE,2013,"111,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,15000
+Mercedes-Benz,Metris Base,2019,"10,500 mi.",Gasoline,Black,Brown,None reported,Yes,79500
+Land,Rover Range Rover Evoque Pure,2015,"115,550 mi.",Gasoline,White,Black,None reported,Yes,17500
+Acura,TLX Type S w/Performance Tire,2023,"1,798 mi.",Gasoline,Black,Black,None reported,Yes,53000
+Mercedes-Benz,SL-Class SL500 Roadster,2003,"80,081 mi.",Gasoline,White,Beige,None reported,Yes,12500
+Porsche,Cayman Base,2016,"10,431 mi.",Gasoline,Red,Black,None reported,Yes,50999
+Porsche,Cayenne Base,2018,"70,455 mi.",Gasoline,White,Black,None reported,Yes,45855
+Acura,RLX Advance Package,2016,"102,665 mi.",Gasoline,Black,Black,None reported,Yes,15450
+Mercedes-Benz,C-Class C 300 4MATIC,2020,"14,220 mi.",Gasoline,Blue,Beige,None reported,Yes,35500
+Mercedes-Benz,E-Class E 350 4MATIC,2010,"67,800 mi.",Gasoline,Black,Black,None reported,Yes,13999
+Lexus,RC 350 F Sport,2021,"23,436 mi.",Gasoline,Black,Black,None reported,Yes,41927
+Lexus,RX 350 Base,2021,"30,761 mi.",Gasoline,Eminent White Pearl,Black,None reported,,44950
+Ford,Bronco Sport Outer Banks,2021,"31,654 mi.",Gasoline,Rapid Red Metallic Tinted Clearcoat,Navy Pier,None reported,,33410
+MINI,Hardtop Cooper,2014,"19,700 mi.",Gasoline,Silver,Black,None reported,Yes,13500
+Mazda,CX-30 2.5 S Select Package,2022,"4,004 mi.",Gasoline,Black,Black,None reported,Yes,25500
+Honda,Odyssey LX,2011,"185,000 mi.",Gasoline,Purple,–,None reported,Yes,8900
+Jeep,Grand Cherokee L Laredo,2022,"10,232 mi.",Gasoline,Diamond Black,Global Black,None reported,Yes,44646
+Tesla,Model Y Performance,2022,"30,000 mi.",,White,White,None reported,Yes,51999
+Land,Rover Range Rover Sport 3.0 Supercharged HST,2021,"27,608 mi.",Gasoline,Fuji White,Pimento / Ebony,None reported,,73897
+Chevrolet,Silverado 1500 LT,2019,"53,433 mi.",Gasoline,Blue,Gray,None reported,Yes,36950
+Chevrolet,Camaro 2SS,2010,"8,949 mi.",Gasoline,Yellow,Black,None reported,Yes,30000
+Lexus,LS 460 Base,2012,"103,000 mi.",Gasoline,White,Beige,None reported,Yes,20500
+Porsche,Taycan Base,2021,"13,344 mi.",,Black,Beige,At least 1 accident or damage reported,Yes,83499
+Lexus,LX 570 Three-Row,2018,"39,300 mi.",Gasoline,Black,Black,None reported,Yes,69500
+Toyota,Sequoia SR5,2023,"1,539 mi.",Hybrid,Green,Boulder,At least 1 accident or damage reported,Yes,76373
+Porsche,911 Carrera,2021,"7,400 mi.",Gasoline,Red,Black,,,116999
+Porsche,Macan S,2020,"29,136 mi.",Gasoline,White,Red,None reported,,58598
+Porsche,911 Carrera,2010,"61,600 mi.",Gasoline,Black,Black,None reported,Yes,51750
+Genesis,G70 3.3T Advanced,2019,"48,000 mi.",Gasoline,Black,Black,None reported,Yes,29999
+Bentley,Continental GT Speed,2023,714 mi.,Gasoline,C / C,Hotspur,None reported,Yes,349950
+Ford,Bronco Big Bend,2022,"17,000 mi.",Gasoline,Gray,–,None reported,Yes,44000
+Honda,Pilot EX-L,2016,"135,350 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,19900
+Lexus,LC 500 Base,2018,"29,800 mi.",Gasoline,Black,Black,None reported,Yes,68495
+Chevrolet,Camaro 2SS,2023,"2,300 mi.",Gasoline,Red,Black,None reported,Yes,51500
+Toyota,Camry LE,2005,"108,000 mi.",Gasoline,Beige,Gray,None reported,Yes,7850
+Lucid,Air Pure,2023,"1,300 mi.",,Black,Gray,,,86900
+Nissan,Leaf SL,2012,"102,000 mi.",,Silver,Gray,None reported,Yes,4200
+Lexus,ES 350 Base,2010,"113,500 mi.",Gasoline,Red,Beige,At least 1 accident or damage reported,Yes,11000
+Ford,F-250 King Ranch,2021,"93,400 mi.",Diesel,Red,Brown,,,69995
+Tesla,Model X 75D,2017,"70,579 mi.",,Black,White,None reported,Yes,42250
+Nissan,Frontier SV,2013,"67,000 mi.",Gasoline,Blue,Gray,None reported,Yes,15500
+Audi,A3 2.0T Premium,2017,"137,000 mi.",Gasoline,White,Gray,None reported,Yes,10995
+Mercedes-Benz,E-Class E 300 4MATIC,2018,"53,705 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,25900
+Ferrari,488 Spider Base,2019,"13,900 mi.",Gasoline,Red,Black,None reported,Yes,315000
+Cadillac,Escalade ESV Premium Luxury,2021,"53,169 mi.",Gasoline,Black,Black,None reported,Yes,81500
+BMW,540 i xDrive,2019,"36,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,41995
+Toyota,Land Cruiser Base,2017,"65,000 mi.",Gasoline,Black,Brown,At least 1 accident or damage reported,Yes,65000
+Volkswagen,Jetta 1.4T SE,2017,"61,000 mi.",Gasoline,White,Black,None reported,Yes,15995
+Chevrolet,Camaro 2SS,2012,"60,345 mi.",Gasoline,Yellow,Black,None reported,Yes,26950
+Hyundai,Veloster Base,2013,"56,837 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,10500
+Toyota,FJ Cruiser Base,2014,"92,000 mi.",Gasoline,Beige,Black,None reported,Yes,27500
+BMW,435 i xDrive,2014,"90,347 mi.",Gasoline,Silver,Black,None reported,Yes,21800
+Cadillac,XT5 Luxury,2017,"72,060 mi.",Gasoline,Stellar Black Metallic,Shara Beige,None reported,,24590
+Rivian,R1S Launch Edition,2023,"1,885 mi.",,Green,White,None reported,Yes,93500
+Hummer,H3 Base,2007,"153,692 mi.",Gasoline,Beige,Black,None reported,Yes,9995
+Jeep,Liberty Sport,2003,"103,000 mi.",Gasoline,Black,Gray,None reported,Yes,5200
+Porsche,Cayenne GTS,2009,"135,606 mi.",Gasoline,Black,Black,None reported,Yes,15000
+Tesla,Model X 75D,2017,"94,100 mi.",,Black,Orange,At least 1 accident or damage reported,Yes,49900
+Nissan,Armada Platinum,2022,"8,400 mi.",Gasoline,Red,Beige,None reported,Yes,59950
+Mercedes-Benz,GL-Class GL 450 4MATIC,2013,"93,500 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,15900
+Audi,Q3 2.0T Premium Plus,2015,"155,382 mi.",Gasoline,Brown,Gray,At least 1 accident or damage reported,Yes,13500
+Chevrolet,Bolt EUV Premier,2022,"7,624 mi.",,Mosaic Black Metallic,Jet Black,None reported,Yes,31985
+Hyundai,Tucson Limited,2016,"138,000 mi.",Gasoline,Brown,Beige,None reported,Yes,10990
+Buick,Encore GX Essence,2022,"18,185 mi.",Gasoline,Summit White,Whisper Beige,None reported,,31755
+Lincoln,Aviator Reserve AWD,2022,"18,196 mi.",Gasoline,Black,Brown,None reported,Yes,62000
+Audi,TT 2.0T,2018,"42,650 mi.",Gasoline,Gray,Black,None reported,Yes,31990
+Ford,Focus ST Base,2014,"110,000 mi.",Gasoline,Silver,Gray,None reported,Yes,9495
+Hyundai,Palisade Limited,2020,"45,815 mi.",Gasoline,Silver,Black,None reported,Yes,37700
+BMW,135 i,2011,"132,000 mi.",Gasoline,Black,Beige,None reported,Yes,11000
+Kia,Rio S,2021,"67,686 mi.",Gasoline,Silver,Black,None reported,Yes,15700
+Ford,Explorer Platinum,2020,"64,552 mi.",Gasoline,Iconic Silver Metallic,Ebony,At least 1 accident or damage reported,Yes,36750
+BMW,435 Gran Coupe i,2016,"76,009 mi.",Gasoline,White,Beige,None reported,Yes,24950
+Saturn,Sky Red Line,2009,"134,000 mi.",Gasoline,Blue,Black,At least 1 accident or damage reported,Yes,9500
+Maserati,Ghibli S Q4,2018,"20,000 mi.",Gasoline,White,Brown,None reported,Yes,43000
+Audi,S4 3.0 Prestige,2012,"38,718 mi.",Gasoline,Black,Black,None reported,Yes,31000
+Nissan,Maxima 3.5 SR,2019,"72,150 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,26999
+Land,Rover Range Rover HSE SWB,2020,"57,785 mi.",Hybrid,Black,Black,None reported,Yes,63995
+Bentley,Continental GT V8,2022,"10,972 mi.",Gasoline,Red,Black,None reported,Yes,217950
+INFINITI,M37 x,2012,"49,000 mi.",Gasoline,Gray,Black,None reported,Yes,19900
+Tesla,Model 3 Long Range,2019,"27,123 mi.",,Red,Black,None reported,Yes,38200
+Bentley,Continental GT GT Speed,2022,"1,919 mi.",Gasoline,Granite,Porpoise,None reported,,289991
+Jeep,Grand Cherokee Summit,2020,"31,349 mi.",Gasoline,Granite Crystal Clearcoat Metallic,Black,None reported,,39366
+Kia,Telluride SX,2020,"69,185 mi.",Gasoline,Ebony Black,Gray,None reported,,37405
+Mercedes-Benz,E-Class E 350,2022,"14,100 mi.",Gasoline,Gray,Black,None reported,Yes,53000
+BMW,X5 xDrive35i,2017,"105,100 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,23300
+Porsche,911 Turbo S,2021,"1,912 mi.",Gasoline,Silver,Black,None reported,Yes,240000
+Toyota,Tundra SR5 Access Cab,2004,"229,450 mi.",Gasoline,Gray,Gray,None reported,Yes,8250
+Volvo,XC90 Recharge Plug-In Hybrid T8 Inscription 7 Passenger,2022,"7,800 mi.",Plug-In Hybrid,Black,Beige,None reported,Yes,66000
+Dodge,Durango SRT 392,2022,"31,917 mi.",Gasoline,Gray,Black,None reported,Yes,64683
+Mazda,Mazda6 i Grand Touring,2016,"83,100 mi.",–,White,White,None reported,Yes,17800
+BMW,X5 xDrive40i,2019,"60,000 mi.",Gasoline,White,Beige,None reported,Yes,36500
+Dodge,Challenger R/T,2014,"92,861 mi.",Gasoline,Gray,Red,None reported,Yes,19750
+INFINITI,QX80 Base,2016,"60,000 mi.",Gasoline,Silver,Beige,At least 1 accident or damage reported,Yes,25950
+Lexus,NX 200t Base,2016,"83,400 mi.",Gasoline,Blue,Brown,At least 1 accident or damage reported,Yes,22495
+Lincoln,Navigator L Reserve,2019,"67,073 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,47999
+Ford,Explorer Platinum,2021,"64,957 mi.",Gasoline,Black,Light Slate,None reported,Yes,39979
+BMW,330 i xDrive,2018,"74,381 mi.",Gasoline,White,Brown,At least 1 accident or damage reported,Yes,22995
+Chevrolet,Colorado LT Crew Cab,2009,"139,000 mi.",Gasoline,Black,Black,None reported,Yes,14500
+INFINITI,G35 Base,2005,"99,000 mi.",Gasoline,Silver,Black,None reported,Yes,18900
+Toyota,Corolla LE,2010,"72,348 mi.",Gasoline,Red,Gray,At least 1 accident or damage reported,Yes,9995
+Audi,RS 4 Base,2007,"99,769 mi.",Gasoline,Gray,White,None reported,Yes,29995
+Mercedes-Benz,SLC 300 Base,2018,"33,000 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,29900
+Ford,F-150 FX4,2014,"85,500 mi.",Gasoline,Black,Black,None reported,Yes,26900
+Mercedes-Benz,E-Class E 350,2012,"82,046 mi.",Gasoline,Black,Beige,None reported,Yes,13999
+Alfa,Romeo Giulia Base,2020,"30,000 mi.",Gasoline,Black,–,None reported,Yes,28900
+Mercedes-Benz,Sprinter 2500,2016,"399,000 mi.",Diesel,Silver,–,At least 1 accident or damage reported,Yes,24500
+Lincoln,MKC Reserve,2019,"35,469 mi.",Gasoline,Black,–,,,30890
+Lexus,ES 350 Base,2020,"15,324 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,,33364
+Volkswagen,Golf Alltrack TSI SE,2018,"63,277 mi.",Gasoline,White,Black,None reported,Yes,20900
+Jeep,Wrangler Sport,2021,"11,756 mi.",Gasoline,Granite Crystal Metallic Clearcoat,Black,At least 1 accident or damage reported,,33400
+Lexus,RX 350 Base,2021,"5,040 mi.",Gasoline,Beige,Beige,At least 1 accident or damage reported,Yes,48900
+Chevrolet,Corvette Stingray w/2LT,2022,"7,900 mi.",Gasoline,White,Red,None reported,Yes,92500
+Porsche,911 Carrera 4S,2007,"42,635 mi.",Gasoline,Blue,Blue,None reported,Yes,72995
+Mazda,Mazda3 i Touring,2012,"144,900 mi.",Gasoline,Black,–,None reported,Yes,6000
+Toyota,Highlander XLE,2019,"81,301 mi.",Gasoline,Black,Black,None reported,Yes,30275
+Cadillac,SRX Luxury Collection,2016,"61,549 mi.",Gasoline,Red,Ebony,At least 1 accident or damage reported,,19998
+Karma,Revero Base,2018,"20,760 mi.",,White,Black,None reported,Yes,55500
+Volkswagen,Jetta S,2010,"99,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,6000
+Chevrolet,Camaro 2SS,2018,"75,151 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,45000
+Jeep,Wrangler Sport,2018,"23,399 mi.",Gasoline,Black Clearcoat,Black,None reported,,28999
+Volkswagen,Passat 2.0T R-Line,2021,"16,538 mi.",Gasoline,Reflex Silver,Titan Black,None reported,,25998
+Acura,Integra GS-R,1995,"123,000 mi.",–,White,Blue,None reported,Yes,10999
+GMC,Sierra 1500 SLE,2014,"100,080 mi.",E85 Flex Fuel,White,Gray,None reported,Yes,22989
+Ford,F-350 Platinum,2019,"69,205 mi.",Diesel,White,Black,None reported,Yes,73500
+Chevrolet,Trax LS,2020,"20,800 mi.",Gasoline,Black,Beige,None reported,Yes,19000
+Nissan,Murano SL,2007,"120,000 mi.",Gasoline,Silver,Black,None reported,Yes,6750
+Ford,Mustang GT Premium,2014,"37,060 mi.",Gasoline,Black,Black,None reported,Yes,28500
+Nissan,Titan XD SV,2020,"10,001 mi.",Gasoline,Black,Black,None reported,Yes,47214
+Lexus,LX 570 Base,2016,"118,700 mi.",Gasoline,Black,Beige,None reported,Yes,46900
+Ford,E250 Cargo,2013,"87,501 mi.",E85 Flex Fuel,White,Gray,At least 1 accident or damage reported,Yes,17777
+Mazda,CX-9 Signature,2019,"69,771 mi.",Gasoline,Black,Red,None reported,Yes,27500
+Jeep,Grand Cherokee L Laredo,2021,"23,588 mi.",Gasoline,Metallic,Global Black,,,38633
+Volvo,XC70 3.2,2008,"170,000 mi.",Gasoline,White,Beige,None reported,Yes,7000
+Toyota,4Runner SR5 Premium,2021,"36,180 mi.",Gasoline,Black,–,None reported,Yes,36990
+Lexus,RX 450h Base,2010,"168,422 mi.",Hybrid,Black,Beige,At least 1 accident or damage reported,Yes,10900
+Chevrolet,Express 1500 Work Van,2011,"93,009 mi.",E85 Flex Fuel,Summit White,Medium Pewter,None reported,Yes,22495
+Volkswagen,Arteon SEL R-Line,2022,"18,655 mi.",Gasoline,Oryx White Prl,Titan Black,None reported,,38698
+Toyota,Corolla LE,2003,"124,756 mi.",Gasoline,Beige,Beige,At least 1 accident or damage reported,Yes,4995
+Audi,Q7 3.0T Prestige,2018,"70,773 mi.",Gasoline,White,Black,None reported,Yes,30950
+Porsche,Taycan Turbo,2020,"18,000 mi.",,Silver,Black,None reported,Yes,105000
+Volvo,S60 T6 Momentum,2020,"46,250 mi.",Gasoline,White,Charcoal,At least 1 accident or damage reported,Yes,27800
+Subaru,Outback Limited,2020,"44,600 mi.",Gasoline,Silver,Gray,None reported,Yes,28300
+Maserati,Ghibli S Q4,2015,"28,700 mi.",Gasoline,White,Red,,,24900
+BMW,X6 xDrive40i,2021,"27,654 mi.",Hybrid,Mineral White,Black,None reported,,61998
+Lexus,GX 460 Luxury,2020,"37,366 mi.",Gasoline,White,–,,,51890
+Mercedes-Benz,G 550 4x4 Squared Base,2018,"14,381 mi.",Gasoline,Designo Magno Matte,Black,None reported,,204900
+Land,Rover Discovery HSE,2020,"32,705 mi.",Diesel,Portofino Blue Metallic,Tan/Ebony/Ebony,None reported,,46598
+Chevrolet,Camaro 2SS,2017,"13,465 mi.",Gasoline,White,Black,None reported,Yes,44900
+Lexus,RX 350 Base,2009,"178,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,4500
+Jaguar,XJ6 Vanden Plas,1995,"70,000 mi.",–,Gold,–,None reported,Yes,19000
+Porsche,911 Carrera,2005,"46,200 mi.",Gasoline,Silver,Black,None reported,Yes,49999
+Toyota,Land Cruiser Base,1998,"160,000 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,12490
+GMC,Sierra 1500 AT4,2022,100 mi.,Diesel,White,Black,None reported,Yes,62499
+Lexus,LS 430 Base,2002,"42,000 mi.",Gasoline,Silver,Gray,At least 1 accident or damage reported,Yes,15999
+Porsche,Cayenne E-Hybrid S,2016,"96,000 mi.",Plug-In Hybrid,White,Red,At least 1 accident or damage reported,Yes,23000
+Lexus,NX 300 Base,2021,"6,449 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,,35999
+Tesla,Model X P90D,2016,"91,000 mi.",,Silver,White,None reported,Yes,39500
+GMC,Sierra 2500 SLE H/D Extended Cab,2002,"53,850 mi.",Gasoline,Silver,Gray,At least 1 accident or damage reported,Yes,16900
+Ford,Mustang GT,2014,"38,560 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,28500
+Suzuki,SX4 Base,2013,"99,982 mi.",Gasoline,Orange,Gray,At least 1 accident or damage reported,Yes,6900
+Audi,S7 4.0T Premium Plus,2017,"52,500 mi.",Gasoline,Gray,Gray,None reported,Yes,39999
+BMW,M5 Base,2015,"33,000 mi.",Gasoline,Gray,Black,None reported,Yes,65000
+Ford,Escape XLT,2012,"186,268 mi.",E85 Flex Fuel,Blue,Black,None reported,Yes,4500
+Buick,Enclave Premium,2017,"139,105 mi.",Gasoline,Iridium Metallic,Light Titanium,At least 1 accident or damage reported,Yes,17550
+Jeep,Wrangler Unlimited Sport,2017,"84,786 mi.",Gasoline,Gray,Black,None reported,Yes,23500
+Bentley,Arnage R,2005,"8,332 mi.",Gasoline,White,Beige,None reported,Yes,47350
+Chevrolet,Corvette Base,2003,"145,000 mi.",Gasoline,Blue,Black,None reported,Yes,22000
+Cadillac,Escalade Sport Platinum,2021,"26,000 mi.",Gasoline,Black,Black,None reported,Yes,104000
+Kia,Telluride SX,2021,"24,423 mi.",Gasoline,Black,Black,None reported,,44315
+Toyota,Camry Solara SLE,2007,"138,000 mi.",Gasoline,White,Beige,None reported,Yes,6800
+GMC,Yukon SLE,2017,"96,000 mi.",Gasoline,Gray,Black,None reported,Yes,34000
+Bentley,Continental GT V8 First Edition,2020,"27,404 mi.",Gasoline,Dark Sapphire,Linen,None reported,,199991
+Audi,R8 5.2,2014,"21,800 mi.",Gasoline,White,Black,None reported,Yes,117000
+Jeep,Gladiator Overland,2020,"43,000 mi.",Gasoline,White,Beige,None reported,Yes,46500
+Mazda,Mazda3 FWD w/Premium Package,2022,"21,701 mi.",Gasoline,Soul Red Crystal Metallic,Black,None reported,,25099
+BMW,135 i,2009,"72,900 mi.",Gasoline,Gray,Gray,None reported,Yes,15500
+Toyota,Land Cruiser,2016,"50,361 mi.",Gasoline,Silver,Black,None reported,,65998
+Mercedes-Benz,GL-Class GL 450,2011,"148,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,9900
+Chevrolet,Suburban Premier,2021,"73,846 mi.",Gasoline,Midnight Blue Metallic,Jet Black,None reported,Yes,60995
+Kia,Sportage S,2021,"16,949 mi.",Gasoline,Hyper Red,Black,None reported,Yes,24995
+Maserati,Levante S,2017,"54,423 mi.",Gasoline,Black,Black,None reported,Yes,33950
+Tesla,Model X Long Range Plus,2020,"34,000 mi.",,Black,Black,None reported,Yes,69950
+Ford,F-250 LARIAT,2021,"42,245 mi.",Diesel,Agate Black Metallic,Black,None reported,,76598
+Chevrolet,Camaro 2SS,2018,"42,780 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,41100
+Mercedes-Benz,GLB 250 Base 4MATIC,2023,"1,219 mi.",Gasoline,Midnight Black,Classic Red,None reported,,46479
+Mercedes-Benz,SL-Class SL500 Roadster,2005,"127,000 mi.",Gasoline,White,Beige,None reported,Yes,14000
+BMW,320 i xDrive,2016,"185,000 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,7500
+Chrysler,300 Touring,2005,"119,000 mi.",Gasoline,Blue,Beige,None reported,Yes,3500
+Honda,S2000 Base,2001,"119,900 mi.",Gasoline,Black,Red,At least 1 accident or damage reported,Yes,18000
+Mazda,CX-9 Touring Plus,2023,"1,930 mi.",Gasoline,Jet Black Mica,Black,At least 1 accident or damage reported,Yes,40655
+RAM,1500 Limited,2019,"29,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,49500
+Nissan,Pathfinder SL,2020,"45,000 mi.",Gasoline,Black,Black,None reported,Yes,28999
+Chevrolet,Corvette Base,2007,"20,200 mi.",Gasoline,Red,Red,None reported,Yes,27500
+Chevrolet,Silverado 1500 Custom Trail Boss,2021,"51,351 mi.",Gasoline,Black,Jet Black,None reported,Yes,43147
+Tesla,Model 3 Performance,2018,"92,813 mi.",,Red,Black,None reported,Yes,30499
+Nissan,350Z Touring,2008,"123,500 mi.",Gasoline,Gray,Beige,At least 1 accident or damage reported,Yes,13500
+Toyota,Supra A91-MT Edition,2023,"1,500 mi.",Gasoline,Gray,Orange,None reported,Yes,84900
+Nissan,Rogue SL,2016,"97,726 mi.",Gasoline,Gun Metallic,Charcoal,At least 1 accident or damage reported,,15998
+BMW,M3 Base,2008,"133,500 mi.",Gasoline,Gray,Black,None reported,Yes,18500
+Nissan,Rogue Sport S,2021,"24,000 mi.",Gasoline,Gray,Black,None reported,Yes,25500
+Mercedes-Benz,E-Class E 350,2012,"31,130 mi.",Gasoline,Black,Black,None reported,Yes,23500
+Mercedes-Benz,GLS 450 Base 4MATIC,2018,"62,808 mi.",Gasoline,Black,–,At least 1 accident or damage reported,,38598
+Chevrolet,Silverado 1500 Hybrid 1HY,2011,"82,963 mi.",Hybrid,White,Black,None reported,Yes,20995
+Chevrolet,Silverado 1500 RST,2020,"40,929 mi.",Gasoline,Cajun Red Tintcoat,Jet Black,At least 1 accident or damage reported,Yes,44800
+BMW,X6 xDrive35i,2018,"27,214 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,40950
+Mercedes-Benz,EQS 450+ Base,2022,"16,238 mi.",,White,Beige,None reported,Yes,62479
+Chevrolet,Corvette Stingray w/3LT,2023,"1,100 mi.",Gasoline,Gray,Beige,None reported,Yes,92000
+Jeep,Wrangler Unlimited Sport,2020,"24,040 mi.",Gasoline,Black Clearcoat,Black,None reported,Yes,35273
+Porsche,Cayenne AWD,2020,"34,580 mi.",Gasoline,Black,Red,None reported,Yes,56000
+Ford,Edge SEL,2021,"17,836 mi.",Gasoline,Silver,Ebony,None reported,Yes,31933
+Ford,Explorer XLT,2020,"67,015 mi.",Gasoline,Oxford White,Sandstone,None reported,,28590
+Lincoln,MKC Reserve,2016,"100,000 mi.",Gasoline,White,White,None reported,Yes,24000
+BMW,M4 Base,2018,"10,950 mi.",Gasoline,White,White,None reported,Yes,60995
+Mercedes-Benz,SL-Class SL 63 AMG,2011,"47,400 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,41000
+Rivian,R1S Adventure Package,2023,250 mi.,,Green,Black,,,97500
+Ford,F-150 XLT,2018,"67,650 mi.",Gasoline,Blue,Gray,None reported,Yes,30000
+Acura,ZDX Base,2010,"123,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,13888
+Toyota,Matrix XRS,2003,"143,600 mi.",Gasoline,Black,Black,None reported,Yes,4199
+Polestar,2 Launch Edition,2021,"12,172 mi.",,Thunder Gray,Charcoal,None reported,,35999
+Kia,Forte LXS,2020,"53,452 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,16995
+Porsche,911 Carrera S,2013,"64,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,67000
+Kia,Niro EV EX,2022,"20,000 mi.",,Silver,Black,None reported,Yes,29998
+Jaguar,F-PACE S,2020,"35,580 mi.",Gasoline,Eiger Grey Metallic,Ebony/Light Oyster Stitch,None reported,,46998
+GMC,Yukon SLT,2010,"194,500 mi.",E85 Flex Fuel,White,Beige,At least 1 accident or damage reported,Yes,9500
+Nissan,Xterra S,2008,"100,900 mi.",Gasoline,Black,Gray,None reported,Yes,6999
+BMW,325 xi,2006,"137,825 mi.",Gasoline,Silver,Black,None reported,Yes,4000
+Genesis,GV70 2.5T,2022,"11,000 mi.",Gasoline,White,–,At least 1 accident or damage reported,Yes,48950
+Ford,Transit Connect XLT,2012,"140,450 mi.",Gasoline,Red,Gray,At least 1 accident or damage reported,Yes,8500
+Chevrolet,Tahoe LS,2005,"170,000 mi.",Gasoline,Silver,Gray,At least 1 accident or damage reported,Yes,9000
+Porsche,911 Carrera 4 Cabriolet,2003,"87,600 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,32000
+Hyundai,Santa Fe Sport 2.0L Turbo,2018,"45,800 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,20900
+Chevrolet,Corvette Stingray w/1LT,2023,"3,273 mi.",Gasoline,Black,Red,None reported,Yes,78999
+Lexus,RC F Base,2015,"25,756 mi.",Gasoline,Black,Black,None reported,Yes,49995
+Ford,Mustang Base,1998,"63,900 mi.",Gasoline,White,Gray,None reported,Yes,10300
+Audi,SQ7 4.0T,2022,"28,927 mi.",Gasoline,Matador Red Metallic,Black,None reported,,74900
+Audi,A6 3.0T Prestige,2014,"89,500 mi.",Gasoline,Gray,Black,None reported,Yes,18000
+Subaru,WRX Premium,2017,"62,662 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,24000
+Maserati,Quattroporte Base,2005,"32,000 mi.",Gasoline,Red,Beige,At least 1 accident or damage reported,Yes,2954083
+Jeep,Wrangler Unlimited,2005,"146,000 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,15900
+Volkswagen,CC 2.0T Sport,2016,"76,495 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,13000
+Audi,RS 7 4.0T Prestige,2014,"59,715 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,45000
+Mercedes-Benz,E-Class E 350,2014,"55,000 mi.",Gasoline,Black,Black,None reported,Yes,19250
+BMW,M3 Base,2011,"105,000 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,21900
+Mercedes-Benz,SLS AMG Base,2012,"17,941 mi.",Gasoline,Iridium Silver Metallic,Red,None reported,Yes,226000
+Jeep,Wrangler Rubicon,2014,"99,450 mi.",Gasoline,Gray,Black,None reported,Yes,21000
+Cadillac,DTS Luxury,2007,"130,000 mi.",Gasoline,Gold,Beige,At least 1 accident or damage reported,Yes,3499
+Chevrolet,Trailblazer RS,2022,"42,479 mi.",Gasoline,Mosaic Black Metallic,Jet Black,None reported,Yes,28495
+Volkswagen,Touareg TDI Lux,2015,"15,167 mi.",Diesel,Gold,Black,None reported,Yes,35000
+Chevrolet,Camaro LT1,2022,"7,652 mi.",Gasoline,Blue,Jet Black,None reported,,39998
+Audi,TT 1.8T,2004,"79,500 mi.",Gasoline,Silver,Black,None reported,Yes,12000
+BMW,X5 3.0i,2004,"140,000 mi.",Gasoline,Black,Beige,None reported,Yes,6730
+Lexus,LS 500 Base,2018,"67,296 mi.",Gasoline,–,–,None reported,,40900
+Subaru,BRZ Premium,2023,"5,800 mi.",Gasoline,Black,Black,None reported,Yes,29990
+BMW,X5 eDrive xDrive40e,2018,"45,090 mi.",Plug-In Hybrid,Gray,Black,At least 1 accident or damage reported,Yes,30750
+Honda,Fit Sport,2007,"156,111 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,5200
+Tesla,Model 3 Long Range,2021,"18,000 mi.",,Black,Black,None reported,Yes,42500
+Land,Rover Discovery SE,2018,"63,295 mi.",Gasoline,Blue,White,None reported,Yes,29993
+Buick,Enclave Essence,2020,"55,403 mi.",Gasoline,Red,Gray,At least 1 accident or damage reported,Yes,29444
+Chevrolet,Trailblazer SS,2008,"29,586 mi.",Gasoline,White,Black,None reported,Yes,47900
+Lincoln,Navigator L,2008,"95,000 mi.",Gasoline,Black,Black,None reported,Yes,10900
+Porsche,Cayenne S,2015,"52,111 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,37500
+Ford,F-250 XLT,2017,"29,719 mi.",E85 Flex Fuel,White,Gray,None reported,Yes,31000
+Tesla,Model Y Performance,2020,"39,000 mi.",,Silver,Black,None reported,Yes,43000
+Cadillac,Escalade ESV Platinum,2020,"92,000 mi.",Gasoline,Black,Black,None reported,Yes,50000
+Lexus,CT 200h Base,2016,"39,750 mi.",Hybrid,Black,Black,None reported,Yes,21995
+Porsche,911 Turbo,2022,"13,800 mi.",Gasoline,Gray,Red,None reported,Yes,234000
+Mercedes-Benz,M-Class ML 350 4MATIC,2014,"75,073 mi.",E85 Flex Fuel,Gray,Black,None reported,Yes,21500
+Porsche,Cayenne Base,2019,"30,951 mi.",Gasoline,White,Black,None reported,Yes,80140
+Audi,A4 2.0T Premium quattro,2011,"181,000 mi.",Gasoline,White,Black,None reported,Yes,5500
+Volvo,XC90 T6 Momentum,2018,"110,380 mi.",Gasoline,Gray,Beige,At least 1 accident or damage reported,Yes,22000
+Lexus,ES 250 Base,2021,"17,570 mi.",Gasoline,Emin White,Black,None reported,,39998
+Porsche,911 Carrera Cabriolet,2006,"96,275 mi.",Gasoline,Silver,Black,At least 1 accident or damage reported,Yes,52500
+Honda,Insight EX,2020,"64,200 mi.",Hybrid,White,Black,At least 1 accident or damage reported,Yes,20499
+Nissan,Pathfinder SL,2015,"115,000 mi.",Gasoline,Gray,Black,None reported,Yes,11995
+Acura,TL 3.7,2012,"70,000 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,15051
+Toyota,Highlander Hybrid XLE,2019,"69,350 mi.",Hybrid,Black,Gray,None reported,Yes,36000
+Toyota,Tundra SR5 Double Cab,2005,"170,000 mi.",Gasoline,Silver,Beige,At least 1 accident or damage reported,Yes,11200
+Ford,Fusion Hybrid Base,2011,"223,824 mi.",Hybrid,White,Brown,At least 1 accident or damage reported,Yes,4500
+Chevrolet,Suburban 2500 LS,2006,"60,000 mi.",Gasoline,Brown,Brown,At least 1 accident or damage reported,Yes,24950
+BMW,X7 xDrive40i,2021,"9,200 mi.",Hybrid,White,Brown,At least 1 accident or damage reported,Yes,71200
+BMW,X3 xDrive30i,2019,"92,040 mi.",Gasoline,Alpine White,Black,None reported,Yes,24999
+Lexus,NX 200t Base,2015,"124,250 mi.",Gasoline,Gray,Orange,At least 1 accident or damage reported,Yes,17900
+GMC,Sierra 1500 Denali,2021,"44,691 mi.",Gasoline,White Frost Tri-Coat,Walnut,At least 1 accident or damage reported,,56900
+BMW,i8 Base,2019,"28,200 mi.",Plug-In Hybrid,Gray,Beige,At least 1 accident or damage reported,Yes,79950
+Chevrolet,Suburban Z71,2022,"19,200 mi.",Gasoline,White,Black,None reported,Yes,69790
+Lexus,LS 460 Crafted Line,2015,"74,500 mi.",Gasoline,White,Red,None reported,Yes,33900
+GMC,Terrain SLT-1,2015,"76,296 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,9500
+Ford,E350 Super Duty XLT,2012,"163,000 mi.",E85 Flex Fuel,White,Gray,None reported,Yes,19550
+Chevrolet,Cruze LTZ,2013,"87,000 mi.",Gasoline,Blue,Black,At least 1 accident or damage reported,Yes,10000
+GMC,Yukon XL Denali,2017,"124,000 mi.",Gasoline,Gray,Beige,At least 1 accident or damage reported,Yes,32000
+Jeep,Grand Cherokee Laredo,2012,"166,000 mi.",E85 Flex Fuel,White,Gray,At least 1 accident or damage reported,Yes,13000
+RAM,2500 Tradesman,2018,"52,000 mi.",Diesel,Gray,Black,None reported,Yes,50000
+Mercedes-Benz,G-Class G 550 4MATIC,2016,"96,000 mi.",Gasoline,Blue,Brown,None reported,Yes,65000
+Chevrolet,Express 3500 Base,2009,"75,000 mi.",Gasoline,White,Gray,None reported,Yes,18900
+Cadillac,SRX Luxury Collection,2016,"70,503 mi.",Gasoline,Silver,Beige,None reported,Yes,15500
+Cadillac,CT4 Luxury,2020,"35,200 mi.",Gasoline,Blue,Black,None reported,Yes,28500
+BMW,M3 Base,2011,"43,000 mi.",Gasoline,Black,Black,None reported,Yes,50900
+Ford,Transit-350 XLT,2019,"115,000 mi.",Gasoline,White,Gray,None reported,Yes,39000
+BMW,740 iL,2001,"242,000 mi.",Gasoline,Green,Green,None reported,Yes,7300
+Saab,9-3 Aero,2009,"106,000 mi.",Gasoline,Red,Black,None reported,Yes,12950
+RAM,2500 Powerwagon,2013,"84,220 mi.",Gasoline,White,Gray,At least 1 accident or damage reported,Yes,26500
+Pontiac,Firebird Trans Am,2001,"71,448 mi.",Gasoline,Gray,Black,None reported,Yes,10500
+BMW,325 i,2005,"190,395 mi.",Gasoline,Black,Brown,None reported,Yes,5000
+Chevrolet,Corvette Stingray w/2LT,2023,"2,058 mi.",Gasoline,Gray,Black,None reported,Yes,101999
+Alfa,Romeo Stelvio Quadrifoglio,2019,"26,500 mi.",Gasoline,Gray,Black,None reported,Yes,53900
+Mercedes-Benz,AMG GLS 63 4MATIC,2023,"2,000 mi.",Hybrid,Gray,Beige,None reported,Yes,175000
+Toyota,Prius Touring,2009,"142,500 mi.",Hybrid,Blue,Beige,None reported,Yes,6999
+Jeep,Wrangler Unlimited Sahara,2020,"68,816 mi.",Gasoline,Black Clearcoat,Black,None reported,Yes,35297
+BMW,X6 xDrive50i,2017,"78,500 mi.",Gasoline,Red,Brown,At least 1 accident or damage reported,Yes,42000
+BMW,430 i,2021,"9,472 mi.",Gasoline,White,Blue,None reported,Yes,51000
+Lexus,CT 200h Premium,2014,"131,200 mi.",Hybrid,Brown,Brown,None reported,Yes,14000
+BMW,335 is,2011,"82,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,20000
+Buick,Enclave Leather,2017,"83,280 mi.",Gasoline,Quicksilver Metallic,Ebony,None reported,,20599
+RAM,2500 Laramie,2017,"67,483 mi.",Gasoline,Brown,Beige,At least 1 accident or damage reported,Yes,46500
+Audi,SQ8 4.0T Premium Plus,2021,"43,238 mi.",Gasoline,Black,Red,None reported,Yes,76400
+Toyota,4Runner Sport,2004,"220,450 mi.",Gasoline,Gray,Gray,None reported,Yes,8550
+Chevrolet,Silverado 1500 RST,2020,"19,200 mi.",Gasoline,Gray,Black,None reported,Yes,69999
+Mercedes-Benz,E-Class E 350 4MATIC,2022,"9,006 mi.",Gasoline,Black,Black,None reported,Yes,56999
+Toyota,Tacoma Base,2011,"36,000 mi.",Gasoline,Gray,Gray,None reported,Yes,20000
+Volkswagen,Jetta 1.4T SE,2016,"87,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,13000
+Volkswagen,Touareg V6 Executive,2017,"50,600 mi.",Gasoline,Red,Brown,At least 1 accident or damage reported,Yes,28890
+Volkswagen,Jetta 1.4T S,2019,"59,000 mi.",Gasoline,Gray,Black,None reported,Yes,17000
+Ford,Transit Connect XLT,2015,"194,454 mi.",Gasoline,White,Black,None reported,Yes,9888
+GMC,Yukon SLT,2015,"142,792 mi.",Gasoline,White,Brown,None reported,Yes,22999
+Chevrolet,Traverse Premier,2020,"52,000 mi.",Gasoline,White,Black,None reported,Yes,35800
+Hyundai,Equus Signature,2016,"72,000 mi.",Gasoline,White,Beige,None reported,Yes,21400
+Jaguar,XK8 Base,1999,"15,000 mi.",Gasoline,Green,Beige,None reported,Yes,16370
+Porsche,911 Turbo,2021,"11,938 mi.",Gasoline,Black,–,,,209000
+Mercedes-Benz,A-Class A 220 4MATIC,2019,"28,663 mi.",Gasoline,Jupiter Red,Black,None reported,,29500
+Chevrolet,Avalanche 1500 LTZ,2007,"75,124 mi.",E85 Flex Fuel,Red,Gray,None reported,Yes,16499
+Scion,FR-S Monogram,2014,"163,019 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,8900
+GMC,Sierra 2500 SLE,2015,"116,210 mi.",E85 Flex Fuel,Black,Beige,None reported,Yes,31900
+Cadillac,CTS 2.0L Turbo Luxury,2019,"20,296 mi.",Gasoline,Red Obsession,Very Light Cashmere,None reported,,30599
+BMW,M6 Base,2014,"29,500 mi.",Gasoline,Silver,Black,None reported,Yes,40999
+BMW,X3 xDrive28i,2015,"92,984 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,17000
+Mercedes-Benz,C-Class C 300,2019,"40,000 mi.",Gasoline,Blue,Black,None reported,Yes,27900
+Volkswagen,Jetta GLI,2014,"99,499 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,15000
+BMW,X1 xDrive28i,2021,"25,918 mi.",Gasoline,Gray,Black,None reported,Yes,32000
+Mercedes-Benz,Sprinter 2500 Standard Roof,2018,"41,500 mi.",Diesel,Gray,Black,None reported,Yes,61000
+Honda,CR-V EX,2004,"156,350 mi.",Gasoline,Brown,Beige,At least 1 accident or damage reported,Yes,3990
+Land,Rover Range Rover Sport 3.0L Supercharged HSE,2018,"104,700 mi.",Gasoline,Fuji White,Ivory / Ebony,At least 1 accident or damage reported,,30775
+Kia,Telluride SX,2023,"9,822 mi.",Gasoline,Midnight Black,Gray,None reported,,50998
+Porsche,911 Carrera 4,2013,"67,522 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,59500
+Bentley,Bentayga Speed,2020,"15,109 mi.",Gasoline,Ice,Beluga Hide,,,162950
+Rivian,R1T Launch Edition,2022,"8,681 mi.",,Gray,Black,None reported,Yes,82000
+Mercedes-Benz,GLS 450 Base 4MATIC,2019,"33,481 mi.",Gasoline,Black,Almond Beige,None reported,,43999
+RAM,1500 Laramie,2022,"16,184 mi.",Gasoline,Granite Crystal Clearcoat Metallic,Black,None reported,,46999
+Chevrolet,Suburban Premier,2017,"133,598 mi.",Gasoline,Siren Red Tintcoat,Jet Black,At least 1 accident or damage reported,Yes,29999
+Toyota,C-HR LE,2021,"13,180 mi.",Gasoline,–,–,None reported,,23998
+Land,Rover LR4 Lux,2012,"141,525 mi.",Gasoline,Black,Black,None reported,Yes,14490
+Mercedes-Benz,E-Class E 400,2015,"30,300 mi.",Gasoline,White,Black,At least 1 accident or damage reported,Yes,29000
+Hyundai,Tucson SE,2007,"16,200 mi.",Gasoline,Gold,Beige,None reported,Yes,8200
+Subaru,Impreza WRX,2005,"90,200 mi.",Gasoline,Blue,Black,None reported,Yes,12499
+Ford,F-250 Lariat,2016,"122,650 mi.",Diesel,Gray,Black,None reported,Yes,38900
+Porsche,Boxster S,2005,"44,400 mi.",Gasoline,Silver,Black,None reported,Yes,29800
+Ford,F-250 Lariat,2018,"120,000 mi.",Diesel,Silver,Black,At least 1 accident or damage reported,Yes,55000
+Ford,F-250 Platinum,2022,"6,600 mi.",Gasoline,Blue,Black,At least 1 accident or damage reported,Yes,72900
+Toyota,GR86 Premium,2022,"1,275 mi.",Gasoline,Blue,Black,None reported,Yes,47999
+Audi,S5 3.0T Premium,2021,"18,100 mi.",Gasoline,Gray,Gray,None reported,Yes,51800
+Ferrari,FF Base,2016,"19,987 mi.",Gasoline,Black,Brown,None reported,Yes,149900
+Scion,tC Release Series 6.0,2010,"120,010 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,6500
+Cadillac,ATS 3.6L Luxury,2013,"89,700 mi.",Gasoline,Black,Red,None reported,Yes,17999
+Nissan,Versa 1.8 S,2011,"165,000 mi.",Gasoline,Black,–,None reported,Yes,4000
+Subaru,Impreza WRX,2008,"148,740 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,14500
+Ford,Mustang GT Premium,2019,"35,500 mi.",Gasoline,White,Black,None reported,Yes,32300
+Mercedes-Benz,S-Class S 560 4MATIC,2018,"103,069 mi.",Gasoline,Anthracite Blue Metallic,Silk Beige/Espresso Brown,None reported,,40998
+Ford,F-150 Limited,2019,"42,728 mi.",Gasoline,Black,Brown,None reported,Yes,45950
+Mercedes-Benz,S-Class S 560 4MATIC,2019,"49,500 mi.",Gasoline,Black,Beige,None reported,Yes,55900
+Cadillac,ATS 2.5L,2013,"63,172 mi.",Gasoline,Black,Black,At least 1 accident or damage reported,Yes,12995
+Toyota,Sequoia Limited,2023,"8,200 mi.",Hybrid,Brown,Black,None reported,Yes,78900
+Hyundai,Santa Fe SEL,2021,"2,905 mi.",Gasoline,Shimmering Silver,Black,None reported,,27599
+Porsche,Macan S,2016,"50,000 mi.",Gasoline,Blue,Red,None reported,Yes,36000
+Kia,Telluride EX,2022,"35,938 mi.",Gasoline,Glacial White Pearl,Black,None reported,,43329
+Ford,Mustang EcoBoost,2021,"17,300 mi.",Gasoline,Yellow,Black,None reported,Yes,31000
+GMC,Yukon XL SLT,2019,"65,212 mi.",Gasoline,Summit White,Jet Black,None reported,Yes,42995
+Ford,Maverick Lariat,2022,"13,700 mi.",Hybrid,Blue,Brown,None reported,Yes,39500
+BMW,535 i xDrive,2015,"58,664 mi.",Gasoline,Blue,Gray,At least 1 accident or damage reported,Yes,20950
+RAM,ProMaster 3500 High Roof,2021,"147,834 mi.",Gasoline,Bright White Clearcoat,Black,None reported,Yes,32662
+Ford,F-250 XL,2014,"35,900 mi.",E85 Flex Fuel,Blue,Gray,At least 1 accident or damage reported,Yes,27900
+Audi,Q7 3.0T Premium Plus,2015,"98,527 mi.",Gasoline,Black,Black,,,9995
+GMC,Sierra 1500 SLE Crew Cab,2006,"167,500 mi.",Gasoline,Silver,Black,None reported,Yes,14500
+Kia,Sorento Plug-In Hybrid SX,2022,"15,583 mi.",Hybrid,Aurora Black,Gray,None reported,,40599
+Mercedes-Benz,GLC 300 GLC 300,2021,"12,771 mi.",Gasoline,Black,–,None reported,,42598
+Chevrolet,S-10 LS Crew Cab,2001,"139,000 mi.",Gasoline,Red,Gray,None reported,Yes,7000
+Mercedes-Benz,S-Class S 550,2016,"78,101 mi.",Gasoline,Black,Black,None reported,Yes,34500
+Audi,S4 3.0T Premium Plus,2014,"106,000 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,23000
+Mercedes-Benz,C-Class C300 4MATIC,2021,"11,111 mi.",Gasoline,Gray,Black,None reported,,38998
+Chevrolet,Tahoe LTZ,2015,"134,500 mi.",Gasoline,Black,Black,None reported,Yes,28000
+Mercedes-Benz,C-Class C 250 Sport,2014,"70,612 mi.",Gasoline,White,Beige,None reported,Yes,14500
+BMW,Z4 sDrive28i,2014,"15,889 mi.",Gasoline,Blue,Beige,None reported,Yes,34500
+Buick,Envision Essence,2020,"27,340 mi.",Gasoline,Summit White,Ebony,None reported,,31700
+BMW,435 i,2015,"34,455 mi.",Gasoline,Gray,Beige,None reported,Yes,28000
+Hyundai,Santa Fe Sport 2.0L Turbo Ultimate,2018,"71,669 mi.",Gasoline,Blue,Black,None reported,Yes,20000
+Mazda,Mazda6 iSport VE,2008,"106,000 mi.",Gasoline,Black,Beige,None reported,Yes,4300
+Land,Rover Range Rover Sport 5.0L Supercharged Dynamic,2016,"56,842 mi.",Gasoline,Silver,Black,None reported,Yes,35000
+Chevrolet,Suburban 1500 LTZ,2010,"162,671 mi.",E85 Flex Fuel,Black,Black,None reported,Yes,12000
+Chevrolet,Corvette Base,2010,"23,133 mi.",Gasoline,White,Black,None reported,Yes,35000
+BMW,328 i xDrive,2011,"110,000 mi.",Gasoline,Black,Beige,At least 1 accident or damage reported,Yes,6000
+Ford,Mustang GT Premium,2019,"10,400 mi.",Gasoline,Red,Gray,None reported,Yes,40000
+Subaru,Forester Premium,2021,"42,125 mi.",Gasoline,Crystal Black Silica,Black,None reported,Yes,27899
+Nissan,Titan SE,2009,"127,600 mi.",E85 Flex Fuel,Brown,Gray,None reported,Yes,19500
+Chevrolet,Malibu Premier,2021,"33,400 mi.",Gasoline,White,Black,None reported,Yes,28000
+Porsche,Macan S,2015,"72,329 mi.",Gasoline,Silver,Black,None reported,Yes,29500
+Land,Rover Range Rover Autobiography,2023,"1,148 mi.",Gasoline,Carpathian Grey,Ebony,None reported,,193063
+Mitsubishi,Eclipse Spyder GT,2008,"62,930 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,10000
+Jeep,Patriot Latitude,2015,"109,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,7599
+Porsche,Taycan Base,2022,"9,728 mi.",,White,Beige,None reported,Yes,89000
+Nissan,Xterra S,2008,"227,010 mi.",Gasoline,Gray,Gray,None reported,Yes,3850
+Tesla,Model S 70D,2015,"62,089 mi.",,Black,Beige,None reported,Yes,29975
+Chevrolet,Malibu 1LT,2017,"54,000 mi.",Gasoline,Gray,Gray,At least 1 accident or damage reported,Yes,16000
+Dodge,Dakota SLT Quad Cab,2006,"256,000 mi.",Gasoline,Black,Gray,None reported,Yes,4000
+Land,Rover Range Rover Sport HST MHEV,2020,"19,000 mi.",Hybrid,Silver,Black,,,74900
+Audi,A4 2.0T Premium,2012,"125,000 mi.",Gasoline,Black,Black,None reported,Yes,10500
+Mercedes-Benz,E-Class E 400,2016,"77,000 mi.",Gasoline,White,Beige,At least 1 accident or damage reported,Yes,24000
+Hummer,H2 SUT,2006,"89,900 mi.",Gasoline,Red,Beige,None reported,Yes,29994
+INFINITI,Q70h Base,2016,"52,750 mi.",Hybrid,White,Black,At least 1 accident or damage reported,Yes,28998
+Porsche,911 GT3,2018,"9,712 mi.",Gasoline,Red,Black,None reported,,188900
+INFINITI,Q50 Premium,2014,"79,785 mi.",Gasoline,Red,White,At least 1 accident or damage reported,Yes,16488
+Ford,F-250 Platinum,2022,"4,500 mi.",Gasoline,Black,Black,None reported,Yes,86500
+Subaru,Outback Limited XT,2020,"36,844 mi.",Gasoline,Magnetite Gray Metallic,Black,At least 1 accident or damage reported,,30427
+Mazda,CX-5 Grand Touring,2021,"24,781 mi.",Gasoline,Machine Gray Metallic,Black,,,28991
+Mercedes-Benz,AMG GT R,2018,"3,811 mi.",Gasoline,Black,Black,None reported,Yes,148500
+Jeep,Gladiator Rubicon,2022,"8,794 mi.",Gasoline,White,Black,None reported,Yes,54000
+Audi,Q5 2.0T Premium Plus,2016,"52,105 mi.",E85 Flex Fuel,White,Beige,At least 1 accident or damage reported,Yes,20499
+BMW,X6 M Base,2021,"11,102 mi.",Gasoline,Black,Black,None reported,Yes,101000
+Ford,F-250 Lariat,2023,"3,763 mi.",Diesel,Red,Black,None reported,Yes,92000
+Alfa,Romeo Stelvio Base,2018,"50,000 mi.",Gasoline,Brown,Brown,None reported,Yes,27500
+Ferrari,Roma Base,2022,"2,250 mi.",Gasoline,Gray,Blue,None reported,Yes,259500
+Porsche,Cayman Base,2014,"79,000 mi.",Gasoline,Red,Black,At least 1 accident or damage reported,Yes,42999
+Cadillac,XT5 Premium Luxury,2021,"66,500 mi.",Gasoline,Silver,Black,None reported,Yes,28500
+Honda,Pilot EX-L,2020,"28,886 mi.",Gasoline,Gray,Gray,,,35645
+BMW,X7 xDrive40i,2022,"38,671 mi.",Hybrid,Gray,Blk,None reported,,66998
+Acura,ILX 2.0L w/Premium Package,2015,"75,000 mi.",Gasoline,Gold,Beige,None reported,Yes,14500
+Hyundai,Genesis Coupe 3.8 Grand Touring,2011,"165,454 mi.",Gasoline,Gray,Black,At least 1 accident or damage reported,Yes,4000
+BMW,M3 Base,1999,"184,700 mi.",Gasoline,Blue,Gray,None reported,Yes,36950
