@@ -1,2 +1,2 @@
 # data
-All of the data needed for the Algebra course
+All of the data needed for HackStack courses.
